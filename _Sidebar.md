@@ -1,2 +1,2 @@
 #### Historias de usuario
-* [Listado de historias de usuario consolidado](Listado-de-historias-de-usuario)
+* [Listado de historias de usuario de arquitectura](Historias-de-usuario)
