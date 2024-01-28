@@ -5,12 +5,12 @@ Código | Nombre | Descripción | Responsable
 HU001 | Recomendación de eventos | Como usuario deportivo premium, cuando seleccione una fecha y un lugar dado que el sistema opera normalmente quiero que me recomienden eventos y donde ocurren para poder asistir a uno de ellos. Esto debe suceder en menos de 2 segundos | [Erik Olier](https://github.com/Erikolierq)
 HU002| Situación de riesgo | Como usuario deportivo premium, cuando se detecte un riesgo de salud mientras estoy entrenando dado que el sistema opera normalmente quiero que el aplicativo me notifique para parar el entrenamiento. Esto debe suceder en menos de 2 segundos| [Erik Olier](https://github.com/Erikolierq)
 HU003| Agendar sesión | Como usuario deportivo premium, cuando programe una sesión virtual con un entrenador dado que el sistema opera normalmente quiero agendar una sesión para planear nuevos entrenamientos y verificar mi estado actual. Esto debe suceder en menos de 2 segundos| [Erik Olier](https://github.com/Erikolierq)
-HU004| | | []()
-HU005| | | []()
+HU004|Consulta de Perfil Deportivo |Como usuario de SportApp interesado en monitorear mi progreso, Cuando desee revisar mi perfil deportivo, Dado que el sistema opera normalmente y almacena información detallada de mis actividades, Quiero acceder a una visualización detallada de mi perfil deportivo que incluya mi historial de entrenamientos, métricas de rendimiento (como distancias recorridas, velocidades promedio, calorías quemadas), y progreso hacia mis metas, Para tener una comprensión clara y motivadora de mi evolución y rendimiento en las disciplinas que practico. Esto debe suceder en menos de 2 segundos.| [Irina Sinning](https://github.com/isinning1)
+HU005|Consulta de Recomendaciones de Bienestar | Como usuario de SportApp, Cuando busque consejos generales para mejorar mi bienestar relacionado con el deporte y la alimentación, Dado que el sistema opera normalmente y busca promover un estilo de vida saludable, Quiero acceder a una sección de consejos generales que cubra temas de bienestar, deporte, nutrición, y descanso, Para obtener información útil y consejos prácticos que pueda incorporar en mi rutina diaria para mejorar mi salud y rendimiento deportivo. Esto debe suceder en menos de 2 segundos. accesible en todo momento.| [Irina Sinning](https://github.com/isinning1)
 HU006| | | []()
-HU007| | | []()
-HU008| | | []()
+HU007| |  | []()
+HU008| |  | []()
 HU009| | | []()
-HU0010| | | []()
+HU010|Registro de usuario | Como deportista interesado en unirme a SportApp, Cuando acceda al portal web para registrarme, Dado que el sistema opera normalmente, Quiero introducir mis datos básicos (nombre, apellido, tipo de identificación, número de identificación, género, edad, peso, altura, país y ciudad de nacimiento y residencia) a través de un formulario sencillo, Para crear mi perfil en la plataforma y comenzar a recibir recomendaciones personalizadas. Esto debe suceder de forma intuitiva y el proceso de registro debe completarse en menos de 3 segundos tras la confirmación de los datos. | []()
 
 Como <fuente>, cuando <estimulo> dado que <Ambiente> quiero <descripción funcional> para <respuesta>. Esto debe suceder <medida de la respuesta>
