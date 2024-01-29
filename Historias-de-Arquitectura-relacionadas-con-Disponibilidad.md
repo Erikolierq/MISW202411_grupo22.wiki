@@ -1,5 +1,16 @@
-# Listado de Historias de Arquitectura relacionadas con Disponibilidad
+# Listado de Historias de Arquitectura relacionadas con Disponibilidad (En Desarrollo Semana 2)
 
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
 HU001 | | | 
+HU002 | | | 
+HU003 | | | 
+HU004 | | | 
+HU005 | | | 
+HU006 | | | 
+HU007 | | | 
+HU008 | | | 
+HU009 | | | 
+HU010 | | | 
+HU011 | | | 
+HU012 | | | 
