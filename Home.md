@@ -8,6 +8,13 @@
 | Irina Sinning       | i.sinning@uniandes.edu.co |
 | Eduardo Benito Castro | e.benito@uniandes.edu.co |
 
+## Enlaces del Proyecto SportApp
+
+- [Resumen general SportApp](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Resumen-de-Proyecto-SportApp)
+- [Proyecto SportApp Total](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx) [Consulte Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx)
+
+## Wiki del Proyecto
+- [Enlace Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki)
 
 ## Readme
 - [Enlace](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
