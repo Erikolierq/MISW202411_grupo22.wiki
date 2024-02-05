@@ -1,4 +1,4 @@
-# Listado de Historias de Arquitectura relacionadas con Disponibilidad (En Desarrollo Semana 2)
+# Listado de Historias de Arquitectura relacionadas con Disponibilidad 
 
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
