@@ -29,3 +29,16 @@
 - [**Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Historias-de-Arquitectura-relacionadas-con-Disponibilidad)
 - [**Backlog de arquitectura - Enlace a Project - Semana 2** ](https://github.com/users/Erikolierq/projects/2)
 - [**Backlog de arquitectura - Cuaderno de Trabajo Semana 2** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/Ef3cSHL9s-dLm7o5QNJDmYoBh70qauYVPOYbxcskueKswA?e=XSAm7E)
+
+### **Semana 3**
+* #### [**Lanzamiento de Sprint Backlog de Historias de Arquitectura**]() - [Enlace aquí]()
+
+* #### Actividades 
+1. [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**]()
+1. [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+1. [**Aplicación de Tácticas de Arquitectura - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+1. [**Propuesta Diseño de Experimento - Semana 3**]()
+1. [**Propuesta de Construcción de Diseño de Experimento - Semana 3**]()
+1. [**Propuesta de Análisis de resultados del Diseño de Experimento - Semana 3**]()
+1. [**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
+
