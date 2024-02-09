@@ -15,11 +15,17 @@
 
 
 ## Contexto del Problema
+SportApp es una empresa que busca tener un factor diferenciador con su aplicativo, enfocándose en el acompañamiento deportivo a personas no profesionales mediante la recopilación y uso de los datos tanto demográficos como fisiológicos, y asistir a la persona en tiempo real durante y después de sus entrenamientos, permitiendo la adición de servicios de terceros para brindar un beneficio completo.​
 
+​
+SportApp revoluciona el fitness digital para atletas aficionados, adaptándose activamente a la diversidad cultural y nutricional de sus usuarios. La plataforma se esfuerza por liderar el mercado con su flexibilidad y personalización, abarcando un enfoque integral del bienestar. Comprometida firmemente con la seguridad y escalabilidad, SportApp garantiza una experiencia ininterrumpida, mientras explora activamente modelos de negocio innovadores para impulsar su crecimiento en el competitivo mercado de las aplicaciones deportivas.
+- [Resumen general SportApp](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Resumen-de-Proyecto-SportApp)
+- [Proyecto SportApp Total](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx) [Consulte Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx)
+- [Wiki del Proyecto](https://github.com/Erikolierq/MISW202411_grupo22/wiki)
+- [Readme](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
 
 ## Requerimientos
-
-Acceda a los requerimientos a través del siguiente enlace al Link: [Backlog](https://github.com/users/Erikolierq/projects/2)
+- [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Disponibilidad)
 
 ## Planificación
 
