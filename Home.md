@@ -31,7 +31,7 @@
 - [**Backlog de arquitectura - Cuaderno de Trabajo Semana 2** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/Ef3cSHL9s-dLm7o5QNJDmYoBh70qauYVPOYbxcskueKswA?e=XSAm7E)
 
 ### **Semana 3**
-* #### [**Lanzamiento de Sprint Backlog de Historias de Arquitectura**]() - [Enlace aquí]()
+**Lanzamiento de Sprint Backlog de Historias de Arquitectura** 
 
 * #### Actividades 
 1. [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Disponibilidad)
