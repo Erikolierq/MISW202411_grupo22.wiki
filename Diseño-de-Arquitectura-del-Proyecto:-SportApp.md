@@ -29,7 +29,7 @@ SportApp revoluciona el fitness digital para atletas aficionados, adaptándose a
 
 ## Planificación
 
-La planificación se organiza mediante un [Backlog](https://github.com/users/Erikolierq/projects/2)
+La planificación se organiza mediante un [**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
 
 ## Estrategia de Arquitectura
 
