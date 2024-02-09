@@ -1,0 +1,69 @@
+# **Arquitectura de Lanzamiento del Sprint - Semana 3**
+
+## Información del Equipo de Desarrollo
+
+| **Proyecto**        | SportApp     |                     |
+|-----------------|---------------------|---------------------|
+| **Grupo**       |       Grupo 22      |                     |
+| **Integrantes** | **Nombre**          | **Rol**             |
+|                 | Camilo Peña    | Arquitecto y Desarrollador        |
+|                 | Irina Marcela Sinning | Arquitecto y Desarrollador |
+|                 | Erik Gustavo Olier  | Arquitecto y Desarrollador  |
+|                 | Eduardo Benito Castro | Arquitecto y Desarrollador |
+
+
+
+
+## Contexto del Problema
+SportApp es una empresa que busca tener un factor diferenciador con su aplicativo, enfocándose en el acompañamiento deportivo a personas no profesionales mediante la recopilación y uso de los datos tanto demográficos como fisiológicos, y asistir a la persona en tiempo real durante y después de sus entrenamientos, permitiendo la adición de servicios de terceros para brindar un beneficio completo.​
+
+​
+SportApp revoluciona el fitness digital para atletas aficionados, adaptándose activamente a la diversidad cultural y nutricional de sus usuarios. La plataforma se esfuerza por liderar el mercado con su flexibilidad y personalización, abarcando un enfoque integral del bienestar. Comprometida firmemente con la seguridad y escalabilidad, SportApp garantiza una experiencia ininterrumpida, mientras explora activamente modelos de negocio innovadores para impulsar su crecimiento en el competitivo mercado de las aplicaciones deportivas.
+- [Resumen general SportApp](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Resumen-de-Proyecto-SportApp)
+- [Proyecto SportApp Total](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx) [Consulte Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx)
+- [Wiki del Proyecto](https://github.com/Erikolierq/MISW202411_grupo22/wiki)
+- [Readme](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
+
+
+## Requerimientos
+Acceda a los requerimientos seleccionados a través del siguiente enlace al Link: - [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Disponibilidad)
+
+## Planificación
+
+La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link: - [**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
+
+## Estrategia de Arquitectura
+#### [Diseño de Arquitectura del Proyecto: SportApp](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp) - [Enlace aquí](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
+#### [**Visión de Arquitectura Inicial - Semana 1** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EdEvZMOGO41Bn9QKdK0XuYsB6tGYlTODALj8GVp4uinAnQ?e=jvqheO)
+
+
+### [**Arquitectura de Lanzamiento del Sprint - Semana 3**]() 
+_____________________________________________________
+- [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**]() - [Enlace aquí]()
+- [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí]()
+
+La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contempla las siguientes vistas y modelos: 
+
+#### Vista Funcional (Estilo Microservicios)
+- [**Diagrama - Vista Funcional (Estilo Microservicios)** ]()
+  - [**Página 5 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
+- [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
+
+#### Vista de Despliegue
+- [**Diagrama - Vista de Despliegue**]()
+  - [**Página 7 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
+- [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
+
+#### Vista de Información
+- [**Diagrama - Vista de Información**]()
+  - [**Página 9 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
+- [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
+
+#### Vista de Concurrencia
+- [**Diagrama - Vista de Concurrencia**]()
+  - [**Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
+- [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
