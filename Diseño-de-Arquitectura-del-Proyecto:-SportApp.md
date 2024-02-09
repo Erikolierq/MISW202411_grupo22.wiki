@@ -34,7 +34,7 @@ La planificación se organiza mediante un [Backlog](https://github.com/users/Eri
   - [Modelo de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaVppLAd8Q1Emm7c7rX2B1sBXc0zYWnTKeH1MNPDVDLRlw?e=JNB8er) 
 
 
-### [Arquitectura - Lanzamiento del Sprint]() 
+### [**Arquitectura de Lanzamiento del Sprint - Semana 3**]() 
 
 - [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**]() - [Enlace aquí]()
 - [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí]()
@@ -42,26 +42,26 @@ La planificación se organiza mediante un [Backlog](https://github.com/users/Eri
 La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contempla las siguientes vistas y modelos: 
 
 #### Vista Funcional (Estilo Microservicios)
-- [Diagrama - Modelo]()
-- [**Página 5 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Diagrama - Vista Funcional (Estilo Microservicios)]()
+  - [**Página 5 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
 - [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
 
 #### Vista de Despliegue
-- [Diagrama - Modelo]()
-- [**Página 7 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Diagrama - Vista de Despliegue]()
+  - [**Página 7 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
 - [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
 
 #### Vista de Información
-- [Diagrama - Modelo]()
-- [**Página 9 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Diagrama - Vista de Información]()
+  - [**Página 9 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
 - [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
 
 #### Vista de Concurrencia
-- [Diagrama - Modelo]()
-- [**Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [Diagrama - Vista de Concurrencia]()
+  - [**Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
 - [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
 
