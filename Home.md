@@ -34,7 +34,7 @@
 * #### [**Lanzamiento de Sprint Backlog de Historias de Arquitectura**]() - [Enlace aquí]()
 
 * #### Actividades 
-1. [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**]()
+1. [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Disponibilidad)
 1. [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 1. [**Aplicación de Tácticas de Arquitectura - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 1. [**Propuesta Diseño de Experimento - Semana 3**]()
