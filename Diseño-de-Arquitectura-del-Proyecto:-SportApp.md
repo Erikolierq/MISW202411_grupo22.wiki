@@ -25,11 +25,11 @@ SportApp revoluciona el fitness digital para atletas aficionados, adaptándose a
 - [Readme](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
 
 ## Requerimientos
-- [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Disponibilidad)
+Acceda a los requerimientos seleccionados a través del siguiente enlace al Link: - [**Selección de Historias de Arquitectura relacionadas con Disponibilidad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Disponibilidad)
 
 ## Planificación
 
-La planificación se organiza mediante un [**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
+La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link:[**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
 
 ## Estrategia de Arquitectura
 
