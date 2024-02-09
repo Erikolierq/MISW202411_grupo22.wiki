@@ -4,7 +4,7 @@
 
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
-HU002 | Servicios de terceros |Como usuario deportista, cuando requiero un servicio de acompañamiento, dado que el sistema opera normalmente, quiero utilizar los servicios de un tercero, para tener una experiencia de entrenamiento completa. Esto debe suceder con la mayor disponinbilidad.|[Grupo 22](https://github.com/users/Erikolierq/projects/2)
+HU002 | Servicios de terceros |Como usuario deportista, cuando requiero un servicio de acompañamiento, dado que el sistema opera normalmente, quiero utilizar los servicios de un tercero, para tener una experiencia de entrenamiento completa. Esto debe suceder con la mayor disponinbilidad,7x24x365.|[Grupo 22](https://github.com/users/Erikolierq/projects/2)
 HU003 | Monitoreo en entrenamiento| Como usuario deportista, cuando estoy realizando un ejercicio, dado que el sistema opera normalmente, quiero ser monitoreado, para detectar una situación médica de riesgo. Esto debe suceder 7x24x365 |[Grupo 22](https://github.com/users/Erikolierq/projects/2)
 
 
