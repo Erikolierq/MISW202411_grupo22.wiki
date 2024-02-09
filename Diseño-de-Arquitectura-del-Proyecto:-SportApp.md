@@ -61,7 +61,7 @@ La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contem
 
 #### Vista de Concurrencia
 - [Diagrama - Modelo]()
-- [** Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+- [**Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
 - [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
 
