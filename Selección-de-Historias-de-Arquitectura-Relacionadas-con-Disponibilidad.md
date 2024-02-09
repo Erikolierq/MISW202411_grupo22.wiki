@@ -13,8 +13,8 @@ HU003 | Monitoreo en entrenamiento| Como usuario deportista, cuando estoy realiz
 |--------------|-------------|----------------------------------|
 | Completo     | Contienen lo necesario para cumplir con su objetivo. | El detalle  de la descripción, contempla todos los datos. |
 | Consistente  | En las historias no se presentan contradicciones o inconsistencias. |
-| Negociable    | Las historia puede validarse de forma concreta con un equipo de desarrollo  | |
-| Valiosa      | La historia genera valor al producto y a sus posibles usuarios. |  |
+| Negociable    | Las historias puede validarse de forma concreta con un equipo de desarrollo  | |
+| Valiosa      | Las historias generan valor al producto y a sus posibles usuarios. |  |
 | Estimable    | Dado que las historias son concreta e independiente se pueden estimar. |  |
 | Pequeña      | Historias concretas en contextos concreto. | Se puede tener como máximo 4 días. |
 | Comprobable  | La descripción de las historias y de los criterios definidos permite comprobarla. | |
