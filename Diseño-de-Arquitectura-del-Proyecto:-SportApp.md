@@ -40,10 +40,10 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
    - [Modelo de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaVppLAd8Q1Emm7c7rX2B1sBXc0zYWnTKeH1MNPDVDLRlw?e=JNB8er) 
 
 
-### [**Arquitectura de Lanzamiento del Sprint - Semana 3**]() 
+### [**Arquitectura de Lanzamiento del Sprint - Semana 3**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) 
 
-- [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**]() - [Enlace aquí]()
-- [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí]()
+- [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) - [Enlace aquí](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
+- [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 
 La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contempla las siguientes vistas y modelos: 
 
