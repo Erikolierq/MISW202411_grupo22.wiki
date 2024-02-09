@@ -50,6 +50,11 @@ Procederemos a desarrollar y ejecutar las pruebas del experimento diseñado, con
 
 Tras recoger los datos experimentales, analizaremos los resultados para verificar si se cumplen los requisitos de calidad establecidos. Este análisis nos permitirá identificar necesidades de ajustes en la arquitectura y optimizarla basándonos en los hallazgos. Los ajustes propuestos serán implementados para mejorar la disponibilidad del sistema.
 
+### Aspectos Importantes de Desarrollo
+- Implementación en Python/Flask.
+- Presupuesto y equipo definidos para diseño y desarrollo.
+- Periodo de 8 semanas.
+
 
 ## Enlaces del Proyecto SportApp
 
@@ -61,7 +66,4 @@ Tras recoger los datos experimentales, analizaremos los resultados para verifica
 - [**Arquitectura de Lanzamiento del Sprint - Semana 3 - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
 - [Backlog de Arquitectura - Enlace a Project - Semana 3](https://github.com/users/Erikolierq/projects/2)
 
-### Aspectos Importantes de Desarrollo
-- Implementación en Python/Flask.
-- Presupuesto y equipo definidos para diseño y desarrollo.
-- Periodo de 8 semanas.
+
