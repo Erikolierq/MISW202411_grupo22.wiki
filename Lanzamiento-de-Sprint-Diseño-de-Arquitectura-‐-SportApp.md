@@ -64,6 +64,6 @@ Tras recoger los datos experimentales, analizaremos los resultados para verifica
 - [Enlace Readme](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
 - [**Diseño de Arquitectura del Proyecto: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
 - [**Arquitectura de Lanzamiento del Sprint - Semana 3 - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
-- [Backlog de Arquitectura - Enlace a Project - Semana 3](https://github.com/users/Erikolierq/projects/2)
+- [Backlog de Arquitectura - Enlace a Project ](https://github.com/users/Erikolierq/projects/2)
 
 
