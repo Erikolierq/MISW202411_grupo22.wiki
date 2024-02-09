@@ -29,7 +29,7 @@ Acceda a los requerimientos seleccionados a través del siguiente enlace al Link
 
 ## Planificación
 
-La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link:[**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
+La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link: - [**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
 
 ## Estrategia de Arquitectura
 
