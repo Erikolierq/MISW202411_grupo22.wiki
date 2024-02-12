@@ -2,7 +2,7 @@
 
 ## Objetivos del Sprint
 
-Este sprint se centra en el diseño de la arquitectura para solucionar dos historias de usuario críticas para SportApp, garantizando alta disponibilidad y un servicio eficiente a nuestros usuarios.
+Este sprint se centra en el diseño de la arquitectura para solucionar una historia de usuario crítica para SportApp, garantizando alta disponibilidad y un servicio eficiente a nuestros usuarios.
 
 ## Paso 1: Selección de Historias de Arquitectura
 
