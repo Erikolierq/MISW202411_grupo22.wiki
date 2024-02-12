@@ -70,7 +70,7 @@ Para realizar la vista de despliegue de la historia de usuario seleccionada, se 
    - La comunicación entre contenedores mediante TCP/IP está diseñado para ser compatible con una amplia gama de plataformas y tecnologías, facilitando la integración con diferentes componentes y servicios. 
 
 #### Vista de Información
-- [**Diagrama - Vista de Información**]()
+- [**Diagrama - Vista de Información**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EcshQX3NRQxLnxePhrm-NBkBRvfS-l9k4hlkmceWCtbqnQ?e=HPHizL)
   - [**Página 9 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
 - [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
