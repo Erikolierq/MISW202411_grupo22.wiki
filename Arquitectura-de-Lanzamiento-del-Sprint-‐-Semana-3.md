@@ -69,10 +69,18 @@ Para realizar la vista de despliegue de la historia de usuario seleccionada, se 
 #### Vista de Información
 - [**Diagrama - Vista de Información**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EcshQX3NRQxLnxePhrm-NBkBRvfS-l9k4hlkmceWCtbqnQ?e=HPHizL)
   - [**Página 9 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- Tácticas de Arquitectura utilizadas para favorecer la disponibilidad
+- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
+  - Táctica monitor
 
-- Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
+- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
 
+  - Contiene una API Gateway que funciona como un intermediario para controlar el tráfico y monitorizar, asegurando que los servicios estén disponibles y los fallos se gestionen prontamente. ​
+
+  - Se adopta una división basada en funciones específicas para cada microservicio, lo que facilita un diseño simple, cohesivo y menos acoplado, esencial para la escalabilidad y disponibilidad. ​
+
+  - Los microservicios operan de manera independiente, permitiendo escalados específicos según la demanda, como aumentar los recursos para el análisis de riesgos cuando sea necesario. ​
+
+  - El sistema utiliza comunicaciones asíncronas para manejar solicitudes, lo que aumenta la tolerancia a fallos y reduce la dependencia de respuestas inmediatas, manteniendo la continuidad operativa.
 
 #### Vista de Concurrencia
 - [**Diagrama - Vista de Concurrencia**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ed8lZPK8AHtKrbACOtWChwkBWeGxLOOSKwwcP-Q1aFH8WQ?e=gOiglc)
