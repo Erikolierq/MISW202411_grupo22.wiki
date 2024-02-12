@@ -56,10 +56,10 @@
 
 * #### Actividades realizadas
 - [**Aplicación de tácticas de arquitectura** ]()
-  - [**Aplicación de tácticas de arquitectura - Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4** ]()
+  - [**Aplicación de tácticas de arquitectura - Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
   - [**Aplicación de tácticas de arquitectura -Diseño de Comunicación Asíncrona - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
 - [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
-  - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
+  - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUS7jTREHRdDh3aEhnkxoDMBZEE1rK64xBJBtyWz4TnxUw?e=H1ln6E)
   - [**Diseño del Experimento 1 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
 
 * Otros: 
