@@ -47,12 +47,14 @@
 1. [**Descripción de Tácticas de Arquitectura utilizadas para favorecer la disponibilidad y Razonamiento - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
    - [**Descripción de Tácticas de Arquitectura utilizadas para favorecer la disponibilidad y Razonamiento  - Semana 3 - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
 
-### **Semana 4**
+### **Semana 4** (En desarrollo) 
 
-* #### Actividades realizadas
+* #### Actividades previas
 - [**Actualización de Sprint: SportApp - Wiki** ]()
 - [**Actualización de Diseño de Arquitectura del Proyecto: SportApp - Wiki** ]()
 - [**Actualización de Arquitectura del Sprint - Semana 4 - Wiki** ]()
+
+* #### Actividades realizadas
 - [**Aplicación de tácticas de arquitectura** ]()
   - [**Aplicación de tácticas de arquitectura - Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4** ]()
   - [**Aplicación de tácticas de arquitectura -Diseño de Comunicación Asíncrona - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
