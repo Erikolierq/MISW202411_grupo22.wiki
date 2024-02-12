@@ -56,8 +56,18 @@ La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contem
 #### Vista de Despliegue
 - [**Diagrama - Vista de Despliegue**]()
   - [**Página 7 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
-- [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
+- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
+    - Táctica Monitor ​
+- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
+Para realizar la vista de despliegue de la historia de usuario seleccionada, se considera una arquitectura basada en contenedores que comunican a través de TCP/IP, de sistemas distribuidos estilo microservicios. ​
+
+   - El uso de contenedores permite aislamiento y despliegue Rápido y escalabilidad. Esto mejora la mantenibilidad y permite la actualización independiente de cada microservicio. ​
+
+   - Tiene un API Gateway, considerándose el Punto de Entrada para las solicitudes entrantes, lo que simplifica la gestión del tráfico de red y ofrece un lugar central para implementar la monitorización y las políticas de seguridad. ​
+
+   - Cuenta con una táctica por medio de un Componente de Monitoreo para la detección proactiva de Fallas, para mantener la comunicación del sistema y la capacidad de reaccionar rápidamente ante fallos. ​
+
+   - La comunicación entre contenedores mediante TCP/IP está diseñado para ser compatible con una amplia gama de plataformas y tecnologías, facilitando la integración con diferentes componentes y servicios. 
 
 #### Vista de Información
 - [**Diagrama - Vista de Información**]()
@@ -68,8 +78,10 @@ La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contem
 #### Vista de Concurrencia
 - [**Diagrama - Vista de Concurrencia**]()
   - [**Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- [Tácticas de Arquitectura utilizadas para favorecer la disponibilidad]()
-- [Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo]()
+- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
+  - Táctica monitor
+- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
+  - El usuario deportista es monitoreado desde el momento en que empieza a realizar un entrenamiento, este monitoreo recibe datos constantemente para procesarlos y analizar el estado del deportista para que en caso de que detecte una situación médica de riesgo se le notifique instantáneamente al deportista para detener su entrenamiento, es importante que el proceso de entrenamiento se mantenga disponible durante todo el ejercicio y para esto se utiliza una táctica de monitor que constantemente realizará un chequeo de salud a nuestro componente.
 
 
 
