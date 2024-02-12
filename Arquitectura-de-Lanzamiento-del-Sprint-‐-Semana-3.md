@@ -45,7 +45,7 @@ _____________________________________________________
 La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contempla las siguientes vistas y modelos: 
 
 #### Vista Funcional (Estilo Microservicios)
-- [**Diagrama - Vista Funcional (Estilo Microservicios)** ]()
+- [**Diagrama - Vista Funcional (Estilo Microservicios)** ](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EYeRDM8X3k1Fqtap4vOM9cMBf-cpqBYvoKOZs1bMyFzvHQ?e=96076K)
   - [**Página 5 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
 - **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
