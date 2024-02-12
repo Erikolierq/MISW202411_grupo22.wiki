@@ -96,3 +96,13 @@ Para realizar la vista de despliegue de la historia de usuario seleccionada, se 
   - Táctica monitor
 - **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
   - El usuario deportista es monitoreado desde el momento en que empieza a realizar un entrenamiento, este monitoreo recibe datos constantemente para procesarlos y analizar el estado del deportista para que en caso de que detecte una situación médica de riesgo se le notifique instantáneamente al deportista para detener su entrenamiento, es importante que el proceso de entrenamiento se mantenga disponible durante todo el ejercicio y para esto se utiliza una táctica de monitor que constantemente realizará un chequeo de salud a nuestro componente.
+
+
+### Gestión de Cambios 
+
+| Aspecto               | Descripción                                                                                                                    |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Estrategia**        | Adaptación de la arquitectura para mejorar disponibilidad y escalabilidad mediante microservicios.                             |
+| **Tácticas**          | Uso de tácticas de monitoreo para asegurar alertas tiempo real y disponibilidad continua de entrenamientos.        |
+| **Vistas Arquitectónicas** | - **Funcional**: Independencia en despliegues, monitoreo en tiempo real. <br> - **Despliegue**: Contenedores, TCP/IP, API Gateway para gestión de tráfico y seguridad. <br> - **Información**: Control de tráfico y monitoreo vía API Gateway, diseño simplificado por microservicios. <br> - **Concurrencia**: Monitoreo constante durante entrenamientos para notificaciones de riesgo. |
+| **Objetivo**          | Garantizar la optimización la experiencia del usuario. |
