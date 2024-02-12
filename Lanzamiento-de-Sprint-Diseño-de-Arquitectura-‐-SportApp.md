@@ -6,9 +6,8 @@ Este sprint se centra en el diseño de la arquitectura para solucionar dos histo
 
 ## Paso 1: Selección de Historias de Arquitectura
 
-Seleccionamos dos historias de usuario fundamentales que requieren foco en la disponibilidad, detección y enmascaramiento de fallas:
+Seleccionamos una historia de usuario fundamental que requiere foco en la disponibilidad, detección y enmascaramiento de fallas:
 
-- **Historia de Usuario 002 (Servicios de terceros)**
 - **Historia de Usuario 003 (Monitoreo en entrenamiento)**
 
 Consulte los siguientes enlaces para más información:
