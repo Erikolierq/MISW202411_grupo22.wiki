@@ -37,10 +37,14 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 #### [**Visión de Arquitectura Inicial - Semana 1** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EdEvZMOGO41Bn9QKdK0XuYsB6tGYlTODALj8GVp4uinAnQ?e=jvqheO)
 
 
-### [**Arquitectura de Lanzamiento del Sprint - Semana 3**]() 
-_____________________________________________________
-- [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**]() - [Enlace aquí]()
-- [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí]()
+### [**Arquitectura de Lanzamiento del Sprint - Semana 3**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) 
+
+- [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) - [Enlace aquí](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
+- [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+   - [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EYeRDM8X3k1Fqtap4vOM9cMBf-cpqBYvoKOZs1bMyFzvHQ?e=zIJZrC)
+   - [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/ETbJEu16qfFIgVaRLJDhviQBepXYOHCP0Zg5kuMfvKJ3Lg?e=z8HW1V)
+   - [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EcshQX3NRQxLnxePhrm-NBkBRvfS-l9k4hlkmceWCtbqnQ?e=yWDSv6)
+   - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ed8lZPK8AHtKrbACOtWChwkBWeGxLOOSKwwcP-Q1aFH8WQ?e=DqzwMt)
 
 La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contempla las siguientes vistas y modelos: 
 
