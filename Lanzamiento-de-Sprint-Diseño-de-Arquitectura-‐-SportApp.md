@@ -47,7 +47,7 @@ Procederemos a desarrollar y ejecutar las pruebas del experimento diseñado, con
 
 ## Paso 6: Propuesta de Análisis de Resultados
 
-Tras recoger los datos experimentales, analizaremos los resultados para verificar si se cumplen los requisitos de calidad establecidos. Este análisis nos permitirá identificar necesidades de ajustes en la arquitectura y optimizarla basándonos en los hallazgos. Los ajustes propuestos serán implementados para mejorar la disponibilidad del sistema.
+Tras recoger los datos experimentales, analizaremos los resultados para verificar si se cumplen los requisitos de calidad establecidos. Este análisis nos permitirá identificar necesidades de ajustes en la arquitectura y optimizarla basándonos en los hallazgos. 
 
 ## Aspectos Importantes de Desarrollo
 - Implementación en Python/Flask.
