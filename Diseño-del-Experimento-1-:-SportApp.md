@@ -1,5 +1,16 @@
 # Diseño del Experimento 1 : SportApp 
 
+## Tabla de Contenido
+1. [Información del Experimento](#información-del-experimento)
+2. [Hipótesis de diseño](#hipótesis-de-diseño)
+3. [Estilos de Arquitectura asociados al experimento](#estilos-de-arquitectura-asociados-al-experimento)
+4. [Tácticas de Arquitectura asociadas al experimento](#tácticas-de-arquitectura-asociadas-al-experimento)
+5. [Listado de componentes (Microservicios) involucrados en el experimento](#listado-de-componentes-microservicios-involucrados-en-el-experimento)
+6. [Listado de conectores involucrados en el experimento](#listado-de-conectores-involucrados-en-el-experimento)
+7. [Tecnología asociada con el experimento (Desarrollo, infraestructura, almacenamiento)](#tecnología-asociada-con-el-experimento-desarrollo-infraestructura-almacenamiento)
+8. [Distribución de actividades por integrante](#distribución-de-actividades-por-integrante)
+
+
 ## Información del Experimento 
 - **Título  del experimento:** 
 - **Propósito del experimento:** Breve descripción indicando el objetivo del experimento y el punto de sensibilidad a experimentar
@@ -17,27 +28,29 @@
 | Estilos de Arquitectura asociados | Análisis (Atributos de calidad que favorece y desfavorece) |
 | --------------------------------- | -------- |
 | |          |
-
-
+| |          |
+| |          |
 ## Tácticas de Arquitectura asociadas al experimento
 
 | Tácticas de Arquitectura asociadas | Descripción |
 | ---------------------------------- | ----------- |
 |                                    |             |
-
+|                                    |             |
+|                                    |             |
 
 ## Listado de componentes (Microservicios) involucrados en el experimento
 
 | Microservicio | Propósito y comportamiento esperado | Tecnología Asociada |
 |---------------|-------------------------------------|---------------------|
 |               |                                     |                     |
-
-
+|           |                                          |                     |
+|          |                                          |                     |
 ## Listado de conectores involucrados en el experimento
 
 
 | Conector | Comportamiento deseado en el experimento | Tecnología Asociada |
 |----------|------------------------------------------|---------------------|
+|          |                                          |                     |
 |          |                                          |                     |
 
 
@@ -59,4 +72,6 @@
 | Integrante | Tareas a realizar | Esfuerzo Estimado |
 |------------|-------------------|-------------------|
 |            |                   |                   |
-
+|            |                   |                   |
+|            |                   |                   |
+|            |                   |                   |
