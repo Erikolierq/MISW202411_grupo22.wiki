@@ -51,7 +51,7 @@ La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contem
 - **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
 
 #### Vista de Despliegue
-- [**Diagrama - Vista de Despliegue**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EWti9i4gNNdBh68XVkY4S5UB0e7Tfmoc4CkRsbkW6lQuJA?e=Izt46k)
+- [**Diagrama - Vista de Despliegue**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/ETbJEu16qfFIgVaRLJDhviQBepXYOHCP0Zg5kuMfvKJ3Lg?e=qiN0vS)
   - [**Página 7 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
     - Táctica Monitor ​
