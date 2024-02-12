@@ -16,4 +16,4 @@
   - [Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
   - [Diseño de Arquitectura del Proyecto: SportApp - Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
   - [Arquitectura de Lanzamiento del Sprint - Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
-  - [Tácticas de Arquitectura para Disponibilidad - Cuaderno de Trabajo y Wiki](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+  - [Tácticas de Arquitectura para Disponibilidad - Cuaderno de Trabajo](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
