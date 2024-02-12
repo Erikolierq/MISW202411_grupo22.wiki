@@ -52,6 +52,7 @@ La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contem
 - [**Diagrama - Vista Funcional (Estilo Microservicios)** ](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EYeRDM8X3k1Fqtap4vOM9cMBf-cpqBYvoKOZs1bMyFzvHQ?e=96076K)
   - [**Página 5 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
 - **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
+    - Táctica Monitor ​
 - **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
   - Se busca con este modelo tener visibilidad en tiempo real de los posibles riesgos de salud de los deportistas durante los entrenamientos y así poder notificarles un mensaje de alerta para mitigar el riesgo. Adicionalmente, se busca con el estilo de microservicios se busca poder realizar despliegue independiente de cada funcionalidad de la app y así buscar aumentar su disponibilidad. También se busca que en todo momento el deportista tengo sus entrenamientos disponibles y al mismo tiempo tener siempre disponible el servicio de alertas de riesgos de salud para cuidar la integridad del deportista.
 
