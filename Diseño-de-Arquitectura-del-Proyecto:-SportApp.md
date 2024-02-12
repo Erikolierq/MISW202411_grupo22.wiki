@@ -53,6 +53,7 @@ La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contem
 - **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
     - Táctica Monitor ​
 - **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
+    - Se busca con este modelo tener visibilidad en tiempo real de los posibles riesgos de salud de los deportistas durante los entrenamientos y así poder notificarles un mensaje de alerta para mitigar el riesgo. Adicionalmente, se busca con el estilo de microservicios se busca poder realizar despliegue independiente de cada funcionalidad de la app y así buscar aumentar su disponibilidad. También se busca que en todo momento el deportista tengo sus entrenamientos disponibles y al mismo tiempo tener siempre disponible el servicio de alertas de riesgos de salud para cuidar la integridad del deportista.
 
 #### Vista de Despliegue
 - [**Diagrama - Vista de Despliegue**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/ETbJEu16qfFIgVaRLJDhviQBepXYOHCP0Zg5kuMfvKJ3Lg?e=qiN0vS)
