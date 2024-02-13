@@ -1,4 +1,4 @@
-## Resumen de la Revisión de Caso de Estudio: Foto Alpes Semana 4
+## Revisión de Caso de Estudio: Foto Alpes Semana 4
 
 Se ha realizado una revisión  y evaluación del proyecto Foto Alpes, con especial atención a su arquitectura de microservicios, el funcionamiento del componente API Gateway y la efectividad de la plataforma de mensajería en uso.
 
