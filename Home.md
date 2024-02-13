@@ -51,16 +51,14 @@
 
 * #### Actividades previas
 - [**Actualización de Sprint: SportApp - Wiki** ]()
-- [**Actualización de Diseño de Arquitectura del Proyecto: SportApp - Wiki** ]()
-- [**Actualización de Arquitectura del Sprint - Semana 4 - Wiki** ]()
+- [**Actualización de Diseño de Arquitectura del Proyecto: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
 
 * #### Actividades realizadas
-- [**Aplicación de tácticas de arquitectura** ]()
+- [**Aplicación de tácticas de arquitectura** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
   - [**Aplicación de tácticas de arquitectura - Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
   - [**Aplicación de tácticas de arquitectura -Diseño de Comunicación Asíncrona - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
 - [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
   - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUS7jTREHRdDh3aEhnkxoDMBZEE1rK64xBJBtyWz4TnxUw?e=H1ln6E)
   - [**Diseño del Experimento 1 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
 
-* Otros: 
- - [**Revisión de Caso de Estudio: Foto Alpes Semana 4** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Revisi%C3%B3n-de-Caso-de-Estudio:-Foto-Alpes-Semana-4)
+* Otros: [**Revisión de Caso de Estudio: Foto Alpes Semana 4** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Revisi%C3%B3n-de-Caso-de-Estudio:-Foto-Alpes-Semana-4)
