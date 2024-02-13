@@ -1,23 +1,22 @@
 ## Resumen de la Revisión de Caso de Estudio: Foto Alpes Semana 4
 
-### Objetivo
-El propósito de este informe es documentar la revisión y evaluación de la implementación actual de los microservicios del proyecto Foto Alpes, con un enfoque particular en la arquitectura de microservicios, el componente API Gateway, y la plataforma de mensajería utilizada.
+Se ha realizado una revisión  y evaluación del proyecto Foto Alpes, con especial atención a su arquitectura de microservicios, el funcionamiento del componente API Gateway y la efectividad de la plataforma de mensajería en uso.
 
-### Procedimiento de Revisión
-A continuación se detallan los pasos y observaciones clave del proceso de revisión:
-
-#### Descarga e Instalación
-El código fuente del proyecto se ha descargado siguiendo el procedimiento estándar desde el repositorio oficial en GitHub. El enlace directo al repositorio es el siguiente:
+El enlace directo al repositorio es el siguiente:
 - [Repositorio de Microservicios Foto Alpes](https://github.com/ci-cortesg/fotoalpes-microservices-examples/tree/main/vm)
 
 #### Evaluación del API Gateway
-Se ha llevado a cabo una revisión detallada del componente API Gateway, poniendo especial énfasis en cómo maneja la separación entre comandos y consultas. Esta revisión se ha realizado sobre la rama principal (main) del repositorio.
+
+Se revisa el componente API Gateway, con un enfoque particular en su capacidad para distinguir y manejar adecuadamente los comandos y las consultas dentro de la arquitectura de la aplicación. Este análisis se realiza en la rama principal del repositorio del proyecto.
+
+La implementación del API Gateway se ha efectuado utilizando el framework Flask, seleccionado por su naturaleza intuitiva y su capacidad para facilitar un desarrollo ágil y flexible. La elección de Flask para el API Gateway capitaliza su facilidad de uso y su adaptabilidad, lo que se alinea con los principios de una arquitectura orientada a microservicios.
 
 #### Análisis de la Plataforma de Mensajería
-El uso de la plataforma de mensajería ha sido examinado para garantizar que se adhiera a las prácticas recomendadas y patrones de comunicación asíncrona.
+
+Se utiliza Redis Queue como sistema de mensajería para gestionar tareas en segundo plano. Su integración permite desacoplar procesos computacionalmente intensivos de las solicitudes del cliente para mejorar la experiencia del usuario y la eficiencia del sistema.
 
 #### Comparativa de Diseños
-Finalmente, se ha realizado una comparativa entre las modificaciones actuales en los diseños y los modelos previos del módulo anterior. Esta comparativa tiene como objetivo identificar mejoras, regresiones o desviaciones del diseño original.
 
-### Conclusiones y Recomendaciones
-Tras la revisión, se preparará un conjunto de recomendaciones que abordarán cualquier área de mejora identificada, así como sugerencias para futuras iteraciones del diseño de arquitectura.
+La implementación actual utiliza el patrón Command Query Responsibility Segregation  (CQRS) para separar las operaciones de lectura y escritura, lo cual mejora la claridad y la escalabilidad del sistema. Este enfoque es más complejo que las arquitecturas monolíticas, pero ofrece ventajas significativas en términos de rendimiento y mantenibilidad.
+
+Esta implementación de los microservicios en el caso Foto Alpes representa una base sólida para una aplicación de tamaño medio. El uso de Flask y Redis Queue es adecuado para la fase actual del proyecto, proporcionando un buen equilibrio entre simplicidad y funcionalidad. 
