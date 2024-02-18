@@ -54,19 +54,18 @@ Aplicaremos tácticas enfocadas en mejorar la disponibilidad del sistema. Esto i
   - [**Aplicación de tácticas de arquitectura - Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
   - [**Aplicación de tácticas de arquitectura -Diseño de Comunicación Asíncrona - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
 
-## Paso 4: Propuesta de Diseño de Experimento
+## Paso 4: Diseño de Experimento
 
 Para probar la solidez de nuestras decisiones arquitectónicas, diseñaremos un experimento. Este se centrará en simular situaciones de enmascaramiento de fallos y realizar pruebas de fallos controladas. Nuestro objetivo es evaluar la capacidad del sistema para gestionar y recuperarse de estos fallos sin afectar la experiencia del usuario.
+
+- [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
+  - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUS7jTREHRdDh3aEhnkxoDMBZEE1rK64xBJBtyWz4TnxUw?e=H1ln6E)
+  - [**Diseño del Experimento 1 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
 
 ## Paso 5: Propuesta de Construcción del Experimento
 
 Procederemos a desarrollar y ejecutar las pruebas del experimento diseñado, con el fin de recoger datos específicos para identificar áreas de mejora en la gestión de de la disponibilidad del sistema.
 
-
-
-- [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
-  - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUS7jTREHRdDh3aEhnkxoDMBZEE1rK64xBJBtyWz4TnxUw?e=H1ln6E)
-  - [**Diseño del Experimento 1 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
 
 ## Paso 6: Propuesta de Análisis de Resultados
 
