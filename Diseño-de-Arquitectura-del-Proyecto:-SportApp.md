@@ -29,7 +29,7 @@ Acceda a los requerimientos seleccionados a través del siguiente enlace al Link
 
 ## Planificación
 
-La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link: - [**Backlog de Arquitectura - Enlace a Project - Semana 3** ](https://github.com/users/Erikolierq/projects/2)
+La planificación se organiza en un Backlog consúltelo a través del siguiente enlace al Link: - [**Backlog de Arquitectura - Enlace a Project** ](https://github.com/users/Erikolierq/projects/2)
 
 ## Estrategia de Arquitectura
 
@@ -40,64 +40,33 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
    - [Modelo de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaVppLAd8Q1Emm7c7rX2B1sBXc0zYWnTKeH1MNPDVDLRlw?e=JNB8er) 
 
 
-### [**Arquitectura de Lanzamiento del Sprint - Semana 3**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) 
-- [**Resumen de Lanzamiento de Sprint**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Lanzamiento-de-Sprint-Dise%C3%B1o-de-Arquitectura-%E2%80%90-SportApp)
-- [**Pagina Wiki de Arquitectura de Lanzamiento del Sprint**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) - [Enlace aquí](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
-- [**Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
+### [Arquitectura de Lanzamiento del Sprint - Semana 3](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) 
+- [Resumen de Lanzamiento de Sprint](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Lanzamiento-de-Sprint-Dise%C3%B1o-de-Arquitectura-%E2%80%90-SportApp)
+- [Pagina Wiki de Arquitectura de Lanzamiento del Sprint](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) - [Enlace aquí](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
+- [Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
    - [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EYeRDM8X3k1Fqtap4vOM9cMBf-cpqBYvoKOZs1bMyFzvHQ?e=zIJZrC)
    - [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/ETbJEu16qfFIgVaRLJDhviQBepXYOHCP0Zg5kuMfvKJ3Lg?e=z8HW1V)
    - [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EcshQX3NRQxLnxePhrm-NBkBRvfS-l9k4hlkmceWCtbqnQ?e=yWDSv6)
    - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ed8lZPK8AHtKrbACOtWChwkBWeGxLOOSKwwcP-Q1aFH8WQ?e=DqzwMt)
 
-La estrategia de arquitectura para el lanzamiento del Sprint del proyecto contempla las siguientes vistas y modelos: 
 
-#### Vista Funcional (Estilo Microservicios)
-- [**Diagrama - Vista Funcional (Estilo Microservicios)** ](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EYeRDM8X3k1Fqtap4vOM9cMBf-cpqBYvoKOZs1bMyFzvHQ?e=96076K)
-  - [**Página 5 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
-    - Táctica Monitor ​
-- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
-    - Se busca con este modelo tener visibilidad en tiempo real de los posibles riesgos de salud de los deportistas durante los entrenamientos y así poder notificarles un mensaje de alerta para mitigar el riesgo. Adicionalmente, se busca con el estilo de microservicios se busca poder realizar despliegue independiente de cada funcionalidad de la app y así buscar aumentar su disponibilidad. También se busca que en todo momento el deportista tengo sus entrenamientos disponibles y al mismo tiempo tener siempre disponible el servicio de alertas de riesgos de salud para cuidar la integridad del deportista.
+### [**Actualización de Arquitectura - Semana 4**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
+- [**Actualización de Sprint: SportApp - Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Actualizaci%C3%B3n-de-Sprint:-SportApp-%E2%80%90Semana-4)
+- [**Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
+- [**Diseño de Arquitectura del Proyecto: SportApp - Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
+- [**Diseño de Comunicación Asíncrona - Pagina Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
+  - [Vista Funcional (Estilo Microservicios)]()
+  - [Vista de Despliegue]()
+  - [Vista de Información]()
+  - [Vista de Concurrencia]()
 
-#### Vista de Despliegue
-- [**Diagrama - Vista de Despliegue**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/ETbJEu16qfFIgVaRLJDhviQBepXYOHCP0Zg5kuMfvKJ3Lg?e=qiN0vS)
-  - [**Página 7 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
-    - Táctica Monitor ​
-- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
-Para realizar la vista de despliegue de la historia de usuario seleccionada, se considera una arquitectura basada en contenedores que comunican a través de TCP/IP, de sistemas distribuidos estilo microservicios. ​
+## Diseño de Experimento
+- [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
+  - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUS7jTREHRdDh3aEhnkxoDMBZEE1rK64xBJBtyWz4TnxUw?e=H1ln6E)
+  - [**Diseño del Experimento 1 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
 
-   - El uso de contenedores permite aislamiento y despliegue Rápido y escalabilidad. Esto mejora la mantenibilidad y permite la actualización independiente de cada microservicio. ​
 
-   - Tiene un API Gateway, considerándose el Punto de Entrada para las solicitudes entrantes, lo que simplifica la gestión del tráfico de red y ofrece un lugar central para implementar la monitorización y las políticas de seguridad. ​
 
-   - Cuenta con una táctica por medio de un Componente de Monitoreo para la detección proactiva de Fallas, para mantener la comunicación del sistema y la capacidad de reaccionar rápidamente ante fallos. ​
-
-   - La comunicación entre contenedores mediante TCP/IP está diseñado para ser compatible con una amplia gama de plataformas y tecnologías, facilitando la integración con diferentes componentes y servicios. 
-
-#### Vista de Información
-- [**Diagrama - Vista de Información**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EcshQX3NRQxLnxePhrm-NBkBRvfS-l9k4hlkmceWCtbqnQ?e=HPHizL)
-  - [**Página 9 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
-  - Táctica monitor
-
-- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
-
-  - Contiene una API Gateway que funciona como un intermediario para controlar el tráfico y monitorizar, asegurando que los servicios estén disponibles y los fallos se gestionen prontamente. ​
-
-  - Se adopta una división basada en funciones específicas para cada microservicio, lo que facilita un diseño simple, cohesivo y menos acoplado, esencial para la escalabilidad y disponibilidad. ​
-
-  - Los microservicios operan de manera independiente, permitiendo escalados específicos según la demanda, como aumentar los recursos para el análisis de riesgos cuando sea necesario. ​
-
-  - El sistema utiliza comunicaciones asíncronas para manejar solicitudes, lo que aumenta la tolerancia a fallos y reduce la dependencia de respuestas inmediatas, manteniendo la continuidad operativa.
-
-#### Vista de Concurrencia
-- [**Diagrama - Vista de Concurrencia**](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/Ed8lZPK8AHtKrbACOtWChwkBWeGxLOOSKwwcP-Q1aFH8WQ?e=gOiglc)
-  - [**Página 11 - Cuaderno de Trabajo Semana 3** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
-- **Tácticas de Arquitectura utilizadas para favorecer la disponibilidad**
-  - Táctica monitor
-- **Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo**
-  - El usuario deportista es monitoreado desde el momento en que empieza a realizar un entrenamiento, este monitoreo recibe datos constantemente para procesarlos y analizar el estado del deportista para que en caso de que detecte una situación médica de riesgo se le notifique instantáneamente al deportista para detener su entrenamiento, es importante que el proceso de entrenamiento se mantenga disponible durante todo el ejercicio y para esto se utiliza una táctica de monitor que constantemente realizará un chequeo de salud a nuestro componente.
 
 ### Gestión de Cambios 
 
