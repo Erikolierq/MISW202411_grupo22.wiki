@@ -55,10 +55,10 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 - [**Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
 - [**Diseño de Arquitectura del Proyecto: SportApp - Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
 - [**Diseño de Comunicación Asíncrona - Pagina Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
-  - [Vista Funcional (Estilo Microservicios)]()
-  - [Vista de Despliegue]()
-  - [Vista de Información]()
-  - [Vista de Concurrencia]()
+- [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaIVFFKQBzhPrVqn9V7jFykBjR1FHwx55zLXhxFVdV7MPg?e=1MIOgT)
+- [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EY7pfR6nvBtIrFKgwzZJMvABvPiaj4h-NMso7JD3k8H7VA?e=b7fBPj)
+- [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EfgJQkcikrVBtAIxe6ci_d4BQRKVxe3DSoz9yVE8QFD7kg?e=tAEUMh)
+- [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EdYlMD7sJxVGu0WaIRajFDwBo4luq2VE4YRRq3R83jxqOQ?e=q4U16d)
 
 ## Diseño de Experimento
 - [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
@@ -77,3 +77,10 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 | **Vistas Arquitectónicas** | - **Funcional**: Independencia en despliegues, monitoreo en tiempo real. <br> - **Despliegue**: Contenedores, TCP/IP, API Gateway para gestión de tráfico y seguridad. <br> - **Información**: Control de tráfico y monitoreo vía API Gateway, diseño simplificado por microservicios. <br> - **Concurrencia**: Monitoreo constante durante entrenamientos para notificaciones de riesgo. |
 | **Objetivo**          | Garantizar la optimización la experiencia del usuario. |
 
+
+| Aspecto               | Descripción                                                                                                                    |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Estrategia**        |                          |
+| **Tácticas**          |     |
+| **Vistas Arquitectónicas** | - **Funcional**: Independencia en despliegues, monitoreo en tiempo real. <br> - **Despliegue**: Contenedores, TCP/IP, API Gateway para gestión de tráfico y seguridad. <br> - **Información**: Control de tráfico y monitoreo vía API Gateway, diseño simplificado por microservicios. <br> - **Concurrencia**: Monitoreo constante durante entrenamientos para notificaciones de riesgo. |
+| **Objetivo**          | Garantizar la optimización la experiencia del usuario, con un diseño actualizado de las vistas orientado a detectar y enmascarar fallos. |
