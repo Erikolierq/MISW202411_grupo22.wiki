@@ -68,7 +68,7 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 
 
 
-### Gestión de Cambios 
+## Gestión de Cambios 
 
 | Aspecto               | Descripción                                                                                                                    |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------|
