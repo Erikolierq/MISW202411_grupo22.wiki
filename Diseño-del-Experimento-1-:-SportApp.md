@@ -12,9 +12,9 @@
 
 
 ## Información del Experimento 
-- **Título  del experimento:** 
-- **Propósito del experimento:** Breve descripción indicando el objetivo del experimento y el punto de sensibilidad a experimentar
-- **Resultados esperados:** Explique el tipo de resultados esperados al finalizar el experimento
+- **Título  del experimento:** Validación de Disponibilidad y Estrategias de Recuperación ante Fallas en el Sistema de Monitoreo de Entrenamiento de SportApp
+- **Propósito del experimento:** Evaluar la capacidad de SportApp para monitorear eficazmente a los usuarios durante las sesiones de entrenamiento, garantizando una alta disponibilidad y un rendimiento óptimo incluso durante picos de alta demanda. El sistema debe ser capaz de manejar fallos de manera transparente, asegurando la entrega de alertas críticas de manera oportuna una vez se reestablezca el servicio.
+- **Resultados esperados:** Confirmar que el sistema puede manejar un flujo alto de datos en tiempo real, asegurando la disponibilidad, la respuesta rápida a situaciones de riesgo médico, un monitoreo constante del componente cuando el deportista esté entrenando y enmascarar la falla si un componente llega a fallar sin afectar la experiencia del usuario.
 - **Recursos requeridos:** Lista de recursos requeridos para ejecutar el experimento: Software, librerías, hardware, etc.
 - **Elementos de arquitectura involucrados:** Identificador del ASR asociado. Elementos de arquitectura que se verán involucrados en el experimento. En qué vista y modelo de arquitectura se encuentran. Puntos de sensibilidad que se desean probar.
 - **Esfuerzo estimado:** Tiempo y horas hombre estimadas para realizar el experimento
