@@ -40,7 +40,7 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
    - [Modelo de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaVppLAd8Q1Emm7c7rX2B1sBXc0zYWnTKeH1MNPDVDLRlw?e=JNB8er) 
 
 
-### [Arquitectura de Lanzamiento del Sprint - Semana 3](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) 
+#### [Arquitectura de Lanzamiento del Sprint - Semana 3](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) 
 - [Resumen de Lanzamiento de Sprint](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Lanzamiento-de-Sprint-Dise%C3%B1o-de-Arquitectura-%E2%80%90-SportApp)
 - [Pagina Wiki de Arquitectura de Lanzamiento del Sprint](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3) - [Enlace aquí](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Arquitectura-de-Lanzamiento-del-Sprint-%E2%80%90-Semana-3)
 - [Diseño de Arquitectura Disponibilidad - Cuaderno de Trabajo Semana 3](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB) - [Enlace aquí](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/ES9EXkqrxotJtk5lrbx1p38BqsDWht59iyNp3ieND5_q2w?e=RLdaAB)
@@ -55,10 +55,10 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 - [**Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
 - [**Diseño de Arquitectura del Proyecto: SportApp - Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
 - [**Diseño de Comunicación Asíncrona - Pagina Wiki**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Comunicaci%C3%B3n-As%C3%ADncrona:-SportApp)
-- [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaIVFFKQBzhPrVqn9V7jFykBjR1FHwx55zLXhxFVdV7MPg?e=1MIOgT)
-- [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EY7pfR6nvBtIrFKgwzZJMvABvPiaj4h-NMso7JD3k8H7VA?e=b7fBPj)
-- [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EfgJQkcikrVBtAIxe6ci_d4BQRKVxe3DSoz9yVE8QFD7kg?e=tAEUMh)
-- [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EdYlMD7sJxVGu0WaIRajFDwBo4luq2VE4YRRq3R83jxqOQ?e=q4U16d)
+  - [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaIVFFKQBzhPrVqn9V7jFykBjR1FHwx55zLXhxFVdV7MPg?e=1MIOgT)
+  - [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EY7pfR6nvBtIrFKgwzZJMvABvPiaj4h-NMso7JD3k8H7VA?e=b7fBPj)
+  - [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EfgJQkcikrVBtAIxe6ci_d4BQRKVxe3DSoz9yVE8QFD7kg?e=tAEUMh)
+  - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EdYlMD7sJxVGu0WaIRajFDwBo4luq2VE4YRRq3R83jxqOQ?e=q4U16d)
 
 ## Diseño de Experimento
 - [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
