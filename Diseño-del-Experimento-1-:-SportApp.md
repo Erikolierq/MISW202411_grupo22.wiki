@@ -74,13 +74,7 @@ Respuesta del sistema ante fallas.
 
 | Integrante | Tareas a realizar | Esfuerzo Estimado |
 |------------|-------------------|-------------------|
-| - Eduardo Benito​. Apoyo Camilo Peña.​ APoyo 2 Erik Olier | Desarrollo de microservicio Monitoreo Deportivo en Flask | 8                  |
-| - Irina Sinning​
-- Apoyo Camilo Peña​
-- Apoyo 2 Erik Olier | Implementación de cola de mensajería con Amazon Simple Queue Service (SQS) | 4                  |
-| - Erik Olier ​
-- Apoyo Eduardo Benito​
-- Apoyo 2 Irina Sinning | Diseño y ejecución de casos de prueba, documentación y análisis de resultados | 4                  |
-| - Camilo Peña ​
-- Apoyo Eduardo Benito ​
-- Apoyo 2 Erik Olier           | Integración con AWS API Gateway | 4                  |
+| - Eduardo Benito​. Apoyo Camilo Peña.​ APoyo 2 Erik Olier | Desarrollo de microservicio Monitoreo Deportivo en Flask | 8 |
+| - Irina Sinning​. - Apoyo Camilo Peña​. - Apoyo 2 Erik Olier | Implementación de cola de mensajería con Amazon Simple Queue Service (SQS) | 4 |
+| - Erik Olier. - ​Apoyo Eduardo Benito​. - Apoyo 2 Irina Sinning | Diseño y ejecución de casos de prueba, documentación y análisis de resultados | 4 |
+| - Camilo Peña. ​- Apoyo Eduardo Benito. ​- Apoyo 2 Erik Olier           | Integración con AWS API Gateway | 4                  |
