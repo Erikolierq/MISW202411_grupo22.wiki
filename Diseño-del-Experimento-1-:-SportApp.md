@@ -30,8 +30,7 @@ Respuesta del sistema ante fallas.
 ## Estilos de Arquitectura asociados al experimento
 | Estilos de Arquitectura asociados | Análisis (Atributos de calidad que favorece y desfavorece) |
 | --------------------------------- | -------- |
-| Orientado a eventos | Favorece la disponibilidad al haber una cola de mensajería y la escalabilidad​
-Desfavorece al aumentar la complejidad de la implementación y puede verse afectada la velocidad de la respuesta debido a la naturaleza distribuida del manejo de eventos. |
+| Orientado a eventos | Favorece la disponibilidad al haber una cola de mensajería y la escalabilidad​. Desfavorece al aumentar la complejidad de la implementación y puede verse afectada la velocidad de la respuesta debido a la naturaleza distribuida del manejo de eventos. |
 | Orientado a microservicios | Favorece el modularidad y la independencia; puede desfavorecer la latencia por la comunicación entre servicios, dada la importancia de las respuestas en tiempo real para la funcionalidad de monitoreo de entrenamiento. |
 
 ## Tácticas de Arquitectura asociadas al experimento
