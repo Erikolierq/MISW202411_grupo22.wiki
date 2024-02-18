@@ -80,7 +80,7 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 
 | Aspecto               | Descripción                                                                                                                    |
 |-----------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| **Estrategia**        |                          |
-| **Tácticas**          |     |
+| **Estrategia**        |   Actualización de Arquitectura para mejorar la Disponibilidad y detección de fallos                       |
+| **Tácticas**          |   Monitor y Mensajería Asíncrona  |
 | **Vistas Arquitectónicas** | - **Funcional**: Independencia en despliegues, monitoreo en tiempo real. <br> - **Despliegue**: Contenedores, TCP/IP, API Gateway para gestión de tráfico y seguridad. <br> - **Información**: Control de tráfico y monitoreo vía API Gateway, diseño simplificado por microservicios. <br> - **Concurrencia**: Monitoreo constante durante entrenamientos para notificaciones de riesgo. |
 | **Objetivo**          | Garantizar la optimización la experiencia del usuario, con un diseño actualizado de las vistas orientado a detectar y enmascarar fallos. |
