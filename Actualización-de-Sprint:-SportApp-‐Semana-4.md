@@ -23,10 +23,10 @@ Desarrollamos modelos de arquitectura utilizando microservicios, para soportar l
 ### Vistas de Arquitectura 
 
 #### **Vistas de Arquitectura (Actualizadas Semana 4)**
-- [Vista Funcional (Estilo Microservicios)]()
-- [Vista de Despliegue]()
-- [Vista de Información]()
-- [Vista de Concurrencia]()
+- [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaIVFFKQBzhPrVqn9V7jFykBjR1FHwx55zLXhxFVdV7MPg?e=1MIOgT)
+- [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EY7pfR6nvBtIrFKgwzZJMvABvPiaj4h-NMso7JD3k8H7VA?e=b7fBPj)
+- [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EfgJQkcikrVBtAIxe6ci_d4BQRKVxe3DSoz9yVE8QFD7kg?e=tAEUMh)
+- [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EdYlMD7sJxVGu0WaIRajFDwBo4luq2VE4YRRq3R83jxqOQ?e=q4U16d)
 
 Para visualizar la información adicional y modelos consulte:
 - [**Diseño de Comunicación Asíncrona -Cuaderno de Trabajo semana 4**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EQSc2hilMj9AhggKncvNH2oBjnqnJLAr5iMMYb8WAw-4jg?e=JevX02)
