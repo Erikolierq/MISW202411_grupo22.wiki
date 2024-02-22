@@ -1,21 +1,46 @@
 # Informe de Desarrollo del Experimento SportApp - Semana 5
 
-## Resumen Ejecutivo
-El siguiente documento presenta un desglose detallado de la planificación, implementación, pruebas y evaluación del experimento SportApp. Se abordan los aspectos técnicos y organizativos del proyecto, enfocándonos en la validación de la disponibilidad y estrategias de recuperación ante fallas.
+A Continuación se realiza un informe detallado de la planificación, implementación, pruebas y evaluación del experimento SportApp. Se abordan los aspectos técnicos y organizativos del proyecto, enfocándonos en la validación de la disponibilidad y estrategias de recuperación ante fallas.
 
 ## 1. Planificación y Diseño
 
 ### Establecimiento del Equipo de Trabajo
-Con el fin de garantizar un proceso de desarrollo cohesivo y eficiente, se procedió a:
 
-- **Evaluación de Competencias**: Se realizó un análisis de las habilidades del equipo para identificar fortalezas individuales.
-- **Asignación de Roles**: Se distribuyeron roles y responsabilidades, asegurando una cobertura integral de todas las áreas críticas del proyecto.
-- **Establecimiento de Comunicaciones**: Se implementaron canales de comunicación y herramientas de seguimiento para mantener una colaboración efectiva.
+Para garantizar un proceso de desarrollo cohesivo y eficiente, se adoptaron los siguientes pasos:
+
+#### Evaluación de Competencias
+Un análisis detallado de las habilidades del equipo permitió identificar las fortalezas individuales, esenciales para el éxito del proyecto.
+
+##### Asignación de Roles
+Los roles y responsabilidades fueron asignados para proporcionar cobertura completa de todas las áreas críticas del proyecto:
+
+| Integrante | Tareas realizadas | Esfuerzo (Horas) |
+|------------|-------------------|------------------|
+| Eduardo Benito (Apoyo: Camilo Peña, Erik Olier) | Desarrollo de microservicio Monitoreo Deportivo en Flask | 8 |
+| Irina Sinning (Apoyo: Camilo Peña, Erik Olier) | Implementación de cola de mensajería con Amazon Simple Queue Service (SQS) | 4 |
+| Erik Olier (Apoyo: Eduardo Benito, Irina Sinning) | Diseño y ejecución de casos de prueba, documentación y análisis de resultados | 4 |
+| Camilo Peña (Apoyo: Eduardo Benito, Erik Olier) | Integración con AWS API Gateway | 4 |
+
+##### Establecimiento de Comunicaciones
+Se implementaron canales de comunicación y herramientas de seguimiento para una colaboración efectiva:
+
+- Slack para comunicaciones diarias y coordinación instantánea.
+- Grupos de WhatsApp para coordinación de tareas urgentes.
+- Seguimiento de tareas a través del Backlog para asegurar el cumplimiento de los objetivos establecidos.
 
 ### Definición de la Arquitectura del Sistema
-Se llevaron a cabo varias sesiones de trabajo para:
 
-- **Diseño Conceptual**: Se crearon representaciones visuales de la arquitectura propuesta, definiendo microservicios y conectores.
+Se realizaron sesiones de trabajo enfocadas en:
+
+#### Diseño Conceptual
+Creación de representaciones visuales de la arquitectura, detallando microservicios y conectores:
+
+- **Modelos Visuales**:
+  - [Vista Funcional (Estilo Microservicios)](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EaIVFFKQBzhPrVqn9V7jFykBjR1FHwx55zLXhxFVdV7MPg?e=1MIOgT)
+  - [Vista de Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EY7pfR6nvBtIrFKgwzZJMvABvPiaj4h-NMso7JD3k8H7VA?e=b7fBPj)
+  - [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EfgJQkcikrVBtAIxe6ci_d4BQRKVxe3DSoz9yVE8QFD7kg?e=tAEUMh)
+  - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EdYlMD7sJxVGu0WaIRajFDwBo4luq2VE4YRRq3R83jxqOQ?e=q4U16d)
+
 - **Documentación Técnica**: Se elaboraron especificaciones detalladas para cada componente y su interacción.
 - **Selección Tecnológica**: Se escogieron los protocolos y herramientas más adecuados, como AWS API Gateway y Amazon SQS.
 
