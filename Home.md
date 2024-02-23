@@ -85,5 +85,7 @@
     - [**Video de Pruebas - Enlace aquí** ]()
     - [**Video de Experimento - Enlace aquí*** ]()
 
+  - [**Reflexiones sobre el proceso de construcción y análisis**]()
+  - [**Evaluación de las decisiones tomadas en el sprint**]()
 - [**Backlog de Arquitectura - Enlace a Project**](https://github.com/users/Erikolierq/projects/2)
 
