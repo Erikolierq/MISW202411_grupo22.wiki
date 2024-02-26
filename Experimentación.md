@@ -28,4 +28,4 @@ Si fue confirmada la hipótesis, mediante el uso de Celery, este funciona como c
 
 ## Evidencias
 
-    - [**Código implementado - Enlace aquí** ](https://github.com/Erikolierq/MISW202411_grupo22/tree/main/SportApp/flaskr)
+  - [**Código implementado - Enlace aquí** ](https://github.com/Erikolierq/MISW202411_grupo22/tree/main/SportApp/flaskr)
