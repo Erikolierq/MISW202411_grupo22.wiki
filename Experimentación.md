@@ -23,7 +23,9 @@
 | Nivel de incertidumbre |Medio, debido a variables desconocidas en la carga de trabajo real y el comportamiento en escenarios de alta concurrencia. |
 
 ## Análisis de los Resultados Obtenidos
-Si fue confirmada la hipótesis, mediante el uso de Celery, este funciona como cola de mensajes entre el componente de ejercicio y el componente de alertas, esta cola recibe las peticiones que provienen de nuestro componente de ejercicio y utilizando la función de delay nos permite programar tareas asíncronas, se define una cantidad de agentes que van a realizar el proceso, lo que ocasiona que se reciban peticiones y se cree una cola de tareas, cuando un agente se encuentra disponible toma esta tarea para ejecutarla, de esta manera si uno de los componentes deja de funcionar, esta deja la tarea en espera hasta que el componente se encuentre disponible nuevamente. 
+* Si fue confirmada la hipótesis. ​
+
+* Mediante el uso de Celery, este funciona como cola de mensajes entre el componente de ejercicio y el componente de alertas, esta cola recibe las peticiones que provienen de nuestro componente de ejercicio y utilizando la función de delay nos permite programar tareas asíncronas, se define una cantidad de agentes que van a realizar el proceso, lo que ocasiona que se reciban peticiones y se cree una cola de tareas, cuando un agente se encuentra disponible toma esta tarea para ejecutarla, de esta manera si uno de los componentes deja de funcionar, esta deja el mensaje en espera hasta que el componente se encuentre disponible nuevamente. Se hizo uso de la librería celery debido a que se identico que sus caracteristicas mas importantes son la escalabilidad, eficiencia, orden de transacciones, tolerancia a fallos y soporta altos picos de carga, esto cumplia con el ejercicio planteado.
 
 
 ## Evidencias
