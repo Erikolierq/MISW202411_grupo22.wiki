@@ -10,9 +10,9 @@
 
 |**Título del experimento**| **Validación de Disponibilidad y Estrategias de Recuperación ante Fallas en el Sistema de Monitoreo de Entrenamiento de SportApp**|
 |------------------------|---------------------------|
-| Propósito del experimento  | Evaluar la capacidad de SportApp para monitorear eficazmente a los usuarios durante las sesiones de entrenamiento.  |
-| Resultados Obtenidos | Confirmar que el sistema puede manejar un flujo alto de datos en tiempo real.  |
-| Esfuerzo total invertido | 20 horas-hombre distribuidas a lo largo de una semana.|
+| Propósito del experimento  | Evaluar la capacidad de SportApp para monitorear eficazmente a los usuarios durante las sesiones de entrenamiento, garantizando una alta disponibilidad y un rendimiento óptimo incluso durante picos de alta demanda. El sistema debe ser capaz de manejar fallos de manera transparente, asegurando la entrega de alertas críticas de manera oportuna una vez se reestablezca el servicio. |
+| Resultados Obtenidos | Los resultados obtenidos de estas pruebas indican que SportApp puede manejar efectivamente las tareas críticas relacionadas con el monitoreo de entrenamiento, la generación de alertas y la actualización de situaciones de riesgo.​|
+| Esfuerzo total invertido | 34 horas hombre distribuidas a lo largo de una semana.|
 
 
 ## Hipótesis de Diseño asociada al experimento
@@ -23,16 +23,9 @@
 | Nivel de incertidumbre |Medio, debido a variables desconocidas en la carga de trabajo real y el comportamiento en escenarios de alta concurrencia. |
 
 ## Análisis de los Resultados Obtenidos
+Si fue confirmada la hipótesis, mediante el uso de Celery, este funciona como cola de mensajes entre el componente de ejercicio y el componente de alertas, esta cola recibe las peticiones que provienen de nuestro componente de ejercicio y utilizando la función de delay nos permite programar tareas asíncronas, se define una cantidad de agentes que van a realizar el proceso, lo que ocasiona que se reciban peticiones y se cree una cola de tareas, cuando un agente se encuentra disponible toma esta tarea para ejecutarla, de esta manera si uno de los componentes deja de funcionar, esta deja la tarea en espera hasta que el componente se encuentre disponible nuevamente. 
 
-1. Indique si la hipótesis de diseño pudo ser confirmada o no.
-2. En caso de que la hipótesis se haya confirmado, explique las decisiones de arquitectura que favorecieron el resultado.
-3. En caso de que los resultados del experimento no hayan sido favorables, explique por qué y cuáles cambios realizaría en el diseño.
 
 ## Evidencias
 
-1. Presente evidencias de los resultados obtenidos en el experimento.
-  - [**Evidencias - Pagina Wiki** ]()
-    - [**Código implementado - Enlace aquí** ]()
-    - [**Video de Aplicación - Enlace aquí** ]()
-    - [**Video de Pruebas - Enlace aquí** ]()
-    - [**Video de Experimento - Enlace aquí*** ]()
+    - [**Código implementado - Enlace aquí** ](https://github.com/Erikolierq/MISW202411_grupo22/tree/main/SportApp/flaskr)
