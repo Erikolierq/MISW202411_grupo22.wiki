@@ -17,7 +17,7 @@ Los roles y responsabilidades fueron asignados para proporcionar cobertura compl
 | Integrante | Tareas realizadas | Esfuerzo (Horas) |
 |------------|-------------------|------------------|
 | Eduardo Benito (Apoyo: Camilo Peña, Erik Olier) | Desarrollo de microservicio Monitoreo Deportivo en Flask | 10 |
-| Irina Sinning (Apoyo: Camilo Peña, Erik Olier) | Implementación de cola de mensajería con Amazon Simple Queue Service (SQS) | 10|
+| Irina Sinning (Apoyo: Camilo Peña, Erik Olier) | Implementación de cola de mensajería con celery| 10|
 | Erik Olier (Apoyo: Eduardo Benito, Irina Sinning) | Diseño y ejecución de casos de prueba, documentación y análisis de resultados | 5 |
 | Camilo Peña (Apoyo: Eduardo Benito, Erik Olier) | Integración con AWS API Gateway | 5 |
 
