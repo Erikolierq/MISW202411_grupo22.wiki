@@ -2,7 +2,7 @@
 
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
-HU001 |  |
+HU001 | | |[Erik Olier](https://github.com/Erikolierq)
 HU002 | ||[Erik Olier](https://github.com/Erikolierq)
 HU003 | | |[Erik Olier](https://github.com/Erikolierq)
 HU004 | ||[Irina Sinning](https://github.com/isinning1)
