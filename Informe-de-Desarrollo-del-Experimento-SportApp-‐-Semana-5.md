@@ -91,11 +91,11 @@ Asegúrate de tener Celery y Redis instalados en tu entorno. Puedes instalar Cel
 ```bash
 pip install celery
 pip install redis
-
+```
 Asegúrate de estar dentro de la carpeta del proyecto sportapp para ejecutar comandos de Celery. 
 ```bash
 celery -A flaskr.tareas.celery_app worker --loglevel=info 
-
+```
 ## 4. Infraestructura y Despliegue
 
 **Aplicación Flask**: La aplicación Flask se ejecuta en el entorno de desarrollo local, generalmente accesible a través de localhost en un puerto específico (por defecto, el puerto 5000 para Flask).
