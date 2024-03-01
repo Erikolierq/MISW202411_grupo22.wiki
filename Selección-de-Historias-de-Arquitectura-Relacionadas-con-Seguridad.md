@@ -5,10 +5,11 @@
 Código | Nombre | Descripción | Responsable
 -- | -- | -- | --
 | | |[Grupo 22](https://github.com/users/Erikolierq/projects/2)
+| | |[Grupo 22](https://github.com/users/Erikolierq/projects/2)
 
-## Historia de usuario detallada
+## Historias de usuario detallada
 
-Identificador | HU003
+Identificador | 
 -- | --
 Nombre | 
 Descripción | 
@@ -17,6 +18,8 @@ Criterios de aceptación |
 ||
 ||
 ||
+
+
 
 
 ## Revisión e Inspección de las Historias de Arquitectura Relacionadas con Disponibilidad Para el Lanzamiento del Sprint 
