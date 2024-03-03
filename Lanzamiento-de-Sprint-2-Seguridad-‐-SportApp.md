@@ -38,8 +38,8 @@ En el contexto del proyecto del curso, se identifican dos tipos de usuarios que 
 
 A partir de los modelos de ataque elaborados en el punto 2, se han construido 12 historias de arquitectura siguiendo el formato visto en el curso. 
 
-Código | Nombre | Descripción | Responsable
--- | -- | -- | --
+Código | Nombre | Descripción 
+-- | -- | -- 
 HU001 |Datos de entrenamiento sin manipulación| Como deportista cuando la información de mis entrenamientos quede guardada dado que el sistema opera normalmente quiero que nadie manipule mi información sin autorización para mantener mi progreso correctamente. Esto debe suceder el 100% de las veces. 
 HU002 |Datos personales sin manipulación| Como deportista cuando mi información personal quede guardada dado que el sistema opera normalmente quiero que nadie manipule mi información sin autorización para que no comprometa la integridad de mis datos. Esto debe suceder el 100% de las veces. 
 HU003 |Comunicación complementaria | Como deportista cuando exista comunicación con una aplicación tercera dado que el sistema opera normalmente quiero que ningún dato se pierda para garantizar la integridad de los datos. Esto debe suceder el 100% de las veces.
