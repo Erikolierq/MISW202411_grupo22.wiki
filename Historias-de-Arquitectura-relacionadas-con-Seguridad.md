@@ -14,3 +14,15 @@ HU009 | Protección de datos de sesión deportiva | Como usuario deportista quie
 HU010 |Protección de datos de salud del deportista| Como usuario quiero que mi información de salud como estatura, peso, tipo de sangre, entre otros, no pueda ser recibida por personas sin autorización. |[Eduardo Benito](https://github.com/ebenitoc97) 
 HU011 |Guardado de información de salud del deportista | Como usuario deportista de la aplicación Quiero que después de guardar mi información personal de salud en la aplicación, esta sea almacenada de manera segura de tal manera que al momento de requerirla nuevamente solamente yo tenga dicha información, esto debe ocurrir el 100% de las veces Para que siempre que use la aplicación tenga acceso a mi información de salud|[Eduardo Benito](https://github.com/ebenitoc97)
 HU012 | Protección en la transmisión de datos de salud a app de terceros | Como usuario quiero que al realizar la transmisión de datos de salud al app de un tercero solo la app autorizada tenga acceso a dicha información el 100% de las veces. Para poder controlar quien tiene acceso a mi información de salud. |[Eduardo Benito](https://github.com/ebenitoc97)
+
+## Enlaces del Proyecto SportApp
+
+- [Resumen general SportApp](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Resumen-de-Proyecto-SportApp)
+- [Proyecto SportApp Total](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx) [Consulte Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx)
+- [Enlace Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki)
+ - [**Lanzamiento Sprint 2 Seguridad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Lanzamiento-de-Sprint-2-Seguridad-%E2%80%90-SportApp)
+   - [**Lanzamiento Sprint 2 - Cuaderno de Trabajo semana 6**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EfCfJSEV9lVPi0985lDW1WkBXAb5EqzMpaihh9a2xM9t8w?e=Obk66m)
+   - [**Historias de Arquitectura relacionadas con Seguridad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Historias-de-Arquitectura-relacionadas-con-Seguridad)
+   - [**Selección de Historias de Arquitectura Relacionadas con Seguridad**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Selecci%C3%B3n-de-Historias-de-Arquitectura-Relacionadas-con-Seguridad)
+- [Enlace Readme](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
+- [Backlog de Arquitectura - Enlace a Project ](https://github.com/users/Erikolierq/projects/2)
