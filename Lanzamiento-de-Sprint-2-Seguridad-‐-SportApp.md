@@ -1,6 +1,9 @@
 # Lanzamiento de Sprint 2 Seguridad ‐ SportApp
 
-## Especificación de requisitos de calidad
+## Especificación de requisitos de calidad  
+
+- [**Lanzamiento Sprint 2 - Cuaderno de Trabajo semana 6**](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EfCfJSEV9lVPi0985lDW1WkBXAb5EqzMpaihh9a2xM9t8w?e=Obk66m)
+
 En el contexto del proyecto del curso, se identifican dos tipos de usuarios que pueden representar amenazas para el sistema a diseñar:
 ### 1. Identificación de Usuarios como Amenazas al Sistema
 
