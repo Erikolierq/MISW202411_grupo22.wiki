@@ -79,4 +79,9 @@ Estas historias se detallan en el siguiente enlace:
   - [**Backlog de Arquitectura - Enlace a Project**](https://github.com/users/Erikolierq/projects/2)
 
 ### 5. Enlaces del Proyecto Semana 6 
+- [Resumen general SportApp](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Resumen-de-Proyecto-SportApp)
+- [Proyecto SportApp Total](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx) [Consulte Aquí](https://uniandes-my.sharepoint.com/:b:/g/personal/i_sinning_uniandes_edu_co/ESBqdYwdthRBgrUWL0SlFrQB56ur90MvCnUr_rl-6dXJQw?e=H1d2jx)
+- [Enlace Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki)
+- [Enlace Readme](https://github.com/Erikolierq/MISW202411_grupo22/blob/main/README.md)
+- [Backlog de Arquitectura - Enlace a Project ](https://github.com/users/Erikolierq/projects/2)
 
