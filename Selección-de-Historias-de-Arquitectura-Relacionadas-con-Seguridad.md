@@ -11,7 +11,7 @@ HU009| Protección de datos de sesión deportiva | Como usuario deportista quier
 | Identificador | HU001 |
 | --- | --- |
 | Nombre | Protección de datos de entrenamiento |
-| Descripción | Como deportista, quiero que la información de mis entrenamientos se guarde de forma segura y no sea manipulada sin autorización, para garantizar la integridad de mis registros y mi progreso deportivo. |
+| Descripción | Como deportista cuando la información de mis entrenamientos quede guardada dado que el sistema opera normalmente quiero que nadie manipule mi información sin autorización para mantener mi progreso correctamente. Esto debe suceder el 100% de las veces.|
 | Criterios de aceptación | - Los datos de entrenamiento deben almacenarse en una base de datos segura y encriptada. |
 | | - Solo los usuarios autorizados, como deportistas, instructores o médicos, pueden modificar los datos de entrenamiento. |
 | | - Se debe implementar un sistema de registro de cambios para rastrear cualquier modificación en los datos de entrenamiento. |
@@ -20,7 +20,7 @@ HU009| Protección de datos de sesión deportiva | Como usuario deportista quier
 | Identificador | HU009 |
 | --- | --- |
 | Nombre | Protección de datos de sesión deportiva |
-| Descripción | Como usuario deportista, quiero que la información de mis sesiones deportivas solo sea accesible para mí, instructores, médicos u otras personas autorizadas, para proteger mi privacidad y evitar la divulgación de mi estado de salud. |
+| Descripción | Como usuario deportista quiero que la información de las sesiones deportivas (Actividad deportiva) que realizo debido a que la aplicación opera normalmente, el 100% de las veces solamente yo, instructores, médicos o personas autorizadas tengan acceso a dicha información. Para que mi información este segura y no se filtre mi estado de salud |
 | Criterios de aceptación | - Solo los usuarios autorizados pueden acceder a la información de las sesiones deportivas. |
 | | - Se debe implementar un sistema de autenticación y autorización robusto para garantizar que solo los usuarios autorizados puedan acceder a la información. |
 | | - Se deben establecer medidas de seguridad para proteger la información de las sesiones deportivas contra accesos no autorizados o filtraciones. |
