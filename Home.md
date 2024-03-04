@@ -104,18 +104,18 @@
   - [**Actualización de Diseño de Arquitectura del Proyecto: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
 
 * #### Actividades realizadas
-- [**Aplicación de tácticas de arquitectura** ]()
-  - [** -Cuaderno de Trabajo semana 7** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EVspFU4kWVFJmeNBNPPAexgB3qCknNYh5C4zC0dKX01nZQ?e=aBcHuL)
-  - [** - Pagina Wiki** ]()
+- [**Tácticas de arquitectura para favorecer la confidencialidad y la integridad en arquitecturas basadas en Microservicios** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
+  - [**Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Cuaderno de Trabajo semana 7** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EVspFU4kWVFJmeNBNPPAexgB3qCknNYh5C4zC0dKX01nZQ?e=aBcHuL)
+  - [**Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
    - [Vista Funcional (Estilo Microservicios)]()
    - [Vista de Despliegue]()
    - [Vista de Información]()
    - [Vista de Concurrencia]()
 
-- [**Diseño del Experimento 2** ]()
+- [**Diseño del Experimento 2** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-2-:--SportApp)
   - [**Diseño del Experimento 2 - Cuaderno de Trabajo Semana 7** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EdlvRAQnKNpJn0MMnIYw1VEBQARrBw3U0N-8-1l7QcQeTA?e=QfPbRv)
-  - [**Diseño del Experimento 2 - Pagina Wiki** ]()
+  - [**Diseño del Experimento 2 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-2-:--SportApp)
 
 - [**Backlog de Arquitectura - Enlace a Project** ](https://github.com/users/Erikolierq/projects/2)
 
-* Otros: [**Revisión de Caso de Estudio: Foto Alpes Semana 4** ]()
+* Otros: [**Revisión de Caso de Estudio: Foto Alpes Semana 7** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Revisi%C3%B3n-del-Caso-de-Estudio:-Foto-Alpes-Semana-7)
