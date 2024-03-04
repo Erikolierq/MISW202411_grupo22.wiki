@@ -100,7 +100,7 @@
 ### **Semana 7** (En Desarrollo) 
 
 * #### Actividades previas
-  - [**Actualización de Sprint 2: SportApp - Wiki** ]()
+  - [**Actualización de Sprint 2: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Actualizaci%C3%B3n-de-Sprint-2-:-SportApp-%E2%80%90-Semana-7-%E2%80%90-SportApp)
   - [**Actualización de Diseño de Arquitectura del Proyecto: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
 
 * #### Actividades realizadas
