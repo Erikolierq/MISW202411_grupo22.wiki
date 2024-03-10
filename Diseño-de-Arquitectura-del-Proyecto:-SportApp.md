@@ -60,11 +60,26 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
   - [Vista de Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EfgJQkcikrVBtAIxe6ci_d4BQRKVxe3DSoz9yVE8QFD7kg?e=tAEUMh)
   - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EdYlMD7sJxVGu0WaIRajFDwBo4luq2VE4YRRq3R83jxqOQ?e=q4U16d)
 
+
+### [**Actualización de Arquitectura - Semana 7**](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
+- [**Actualización de Sprint 2: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Actualizaci%C3%B3n-de-Sprint-2-:-SportApp-%E2%80%90-Semana-7-%E2%80%90-SportApp)
+- [**Actualización de Diseño de Arquitectura del Proyecto: SportApp - Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
+- [**Tácticas de arquitectura para favorecer la confidencialidad y la integridad en arquitecturas basadas en Microservicios** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
+  - [**Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Cuaderno de Trabajo semana 7** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EVspFU4kWVFJmeNBNPPAexgB3qCknNYh5C4zC0dKX01nZQ?e=aBcHuL)
+  - [**Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
+  - [Vista Funcional (Estilo Microservicios)]()
+  - [Vista de Despliegue]()
+  - [Vista de Información]()
+  - [Vista de Concurrencia]()
+
 ## Diseño de Experimento
 - [**Diseño del Experimento 1** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
   - [**Diseño del Experimento 1 - Cuaderno de trabajo semana 4** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EUS7jTREHRdDh3aEhnkxoDMBZEE1rK64xBJBtyWz4TnxUw?e=H1ln6E)
   - [**Diseño del Experimento 1 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-1-:-SportApp)
 
+- [**Diseño del Experimento 2** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-2-:--SportApp)
+  - [**Diseño del Experimento 2 - Cuaderno de Trabajo Semana 7** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EdlvRAQnKNpJn0MMnIYw1VEBQARrBw3U0N-8-1l7QcQeTA?e=QfPbRv)
+  - [**Diseño del Experimento 2 - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-del-Experimento-2-:--SportApp)
 
 
 
