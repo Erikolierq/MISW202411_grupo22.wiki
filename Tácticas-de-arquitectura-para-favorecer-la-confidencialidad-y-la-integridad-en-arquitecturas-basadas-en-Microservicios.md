@@ -4,7 +4,7 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 
 ## Vista funcional
 
-* [Diagrama Vista funcional]()
+* [Diagrama Vista funcional](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EbEIKB2FTIdJp800MPssOz4BAkm_TRC88jD8nlID6aCWEA?e=Y5l4mf)
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
 
@@ -16,7 +16,7 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 
 ## Vista de despliegue
 
-* [Diagrama Vista Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZkhhXxogbJMjVeTJ4EC6TEBLibH9HrsrGswCMKpgUn5Aw?e=lRTRx8)
+* [Diagrama Vista Despliegue](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EQNd8gcQ0w9Aqpjo4TzkWYYBefPz5gV1o9xWfdyP4Jw5hg?e=1RPtnw)
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
 
@@ -38,7 +38,8 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 
 ## Vista de Información
 
-* [Diagrama Vista Información]()
+* [Diagrama Vista Información](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EX-QIlp0zvFDrGa-WWV15RQBBl6VRd-G9RkYSezTteeZfQ?e=4xFvoP)
+
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
 
@@ -50,7 +51,7 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 
 ## Vista de concurrencia
 
-* [Diagrama Vista concurrencia]()
+* [Diagrama Vista concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZHvfCWzjwxJoi2JTbQF-y4BIdu2D8HK0sCoxK9FU_zMQA?e=2hV0nF)
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
 
