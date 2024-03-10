@@ -7,12 +7,15 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 * [Diagrama Vista funcional](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EbEIKB2FTIdJp800MPssOz4BAkm_TRC88jD8nlID6aCWEA?e=Y5l4mf)
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
-
-- Implementamos [tácticas específicas] para reforzar la seguridad en la vista funcional.
+* Certificado de seguridad​
+* Autorizador​
+* API Gateway​
+* Cola de mensajes
 
 ### Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
 
-- Elegimos estas tácticas basándonos en [razones específicas], considerando las necesidades de seguridad de la vista funcional.
+* Con las tácticas de autorizador y certificador de seguridad, buscamos aumentar la protección de la integridad y la confidencialidad de los datos y evitar que el API Getaway no tenga acceso directo a todos los microservicios y evitar ataques. Y el certificador lo que busca es maximizar la seguridad frente a la autenticación de los usuarios.
+
 
 ## Vista de despliegue
 
@@ -21,10 +24,9 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
 
 * Autorizador: Este componente centraliza la autenticación y autorización, garantizando el acceso exclusivo a los clientes verificados a los servicios y operaciones. Tal centralización minimiza la posibilidad de errores y refuerza la seguridad al concentrar la gestión del control de acceso.
-* **Certificador**: Encargado de la administración de certificados y tokens de seguridad, este servicio refuerza la identidad y la seguridad en la comunicación entre servicios. 
+* **Certificado de seguridad**: Encargado de la administración de certificados y tokens de seguridad, este servicio refuerza la identidad y la seguridad en la comunicación entre servicios. 
 * **API Gateway**: Funciona como el punto de entrada único para todas las solicitudes externas, lo que permite una aplicación uniforme de políticas de seguridad, incluyendo autenticación, autorización, defensa contra ataques, limitación de tasas y auditoría, simplificando así la seguridad en el perímetro de la red.
-* **Mensajería Asíncrona**: La arquitectura sugiere el uso de colas de mensajes o un bus de eventos para la comunicación entre servicios, facilitando el desacoplamiento y la escalabilidad. La seguridad se ve reforzada mediante el cifrado de los mensajes y la validación de su integridad, protegiendo contra manipulaciones y repudiaciones.
-* **Microservicios**: Este enfoque divide la aplicación en servicios independientes y autónomos que se comunican mediante API, lo que facilita la implementación de controles de seguridad específicos y la gestión independiente de actualizaciones y despliegues. Esta fragmentación contribuye a una mayor seguridad general y a una gestión más eficiente.
+* **Cola de mensajes**: La arquitectura sugiere el uso de colas de mensajes o un bus de eventos para la comunicación entre servicios, facilitando el desacoplamiento y la escalabilidad. La seguridad se ve reforzada mediante el cifrado de los mensajes y la validación de su integridad, protegiendo contra manipulaciones y repudiaciones.
 
 
 
@@ -42,21 +44,27 @@ Hemos modificado los modelos de la arquitectura del proyecto del curso, incorpor
 
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
-
-- Adoptamos [tácticas específicas] para asegurar la confidencialidad e integridad de la información.
+* Autorizador
+* Certificador
+* API Gateway 
+* Cola de Mensajes 
 
 ### Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
 
-- La selección de estas tácticas se basó en [razones específicas], enfocándonos en la protección de los datos en la vista de información.
+* Estas tácticas permiten que la seguridad sobre nuestro sistema está cubierta y se mitigue el riesgo de ataque, de esta manera ponemos asegurar la confidencialidad de los datos y la integridad de los mismos, por esta razón es importante integrar un certificador y un autorizador, adicional que añadimos una capa más al integrar una plataforma de mensajería que nos ayuda a informar a algún usuario sobre el uso indebido de la aplicación y el acceso a su información.
+
 
 ## Vista de concurrencia
 
 * [Diagrama Vista concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZHvfCWzjwxJoi2JTbQF-y4BIdu2D8HK0sCoxK9FU_zMQA?e=2hV0nF)
 
 ### Tácticas de arquitectura utilizadas para favorecer la seguridad
-
-- Incorporamos [tácticas específicas] para fortalecer la seguridad en la vista de concurrencia.
+* Certificado de seguridad
+* Autorizador
+* API Gateway
+* Cola de mensajes
 
 ### Razonamiento sobre las principales decisiones de arquitectura tomadas en este modelo
 
-- Optamos por estas tácticas considerando [razones específicas], con el objetivo de garantizar la seguridad en entornos concurrentes.
+* Al utilizar estas tácticas fortalecemos la seguridad de nuestro sistema de información, ya que nos proporcionan una protección frente a la integridad y la confidencialidad de los datos, dando inicialmente una autorización para acceder a los recursos y a los datos sensibles, un API Gateway para que no se tenga acceso directo a nuestros microservicios y protegerlo ante ataques y adicional a esto un certificador para autenticar la identidad del usuario que consume el servicios y garantizar una comunicación segura.
+
