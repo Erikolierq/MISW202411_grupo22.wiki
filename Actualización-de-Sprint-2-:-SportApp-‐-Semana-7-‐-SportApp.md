@@ -48,6 +48,11 @@ Para visualizar la información adicional y modelos consulte:
 
 Aplicaremos tácticas enfocadas en mejorar la seguridad del sistema. Esto incluirá la implementación de modelos de certificados de seguridad y autorizadores para asegurar una operación continua y eficaz del sistema incluso en situaciones adversas de intentos de infiltración.
 
+#### Nuevas Incorporaciones en la Arquitectura
+
+- **Servicio Autorizador y Certificador**: Estos nuevos servicios son clave para fortalecer la autenticación y autorización, mejorando así la confidencialidad y la integridad de la información.
+
+Para mas información consulte los siguientes enlaces: 
 
 - [Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Cuaderno de Trabajo semana 7](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EVspFU4kWVFJmeNBNPPAexgB3qCknNYh5C4zC0dKX01nZQ?e=aBcHuL)
 - [Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Página Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
