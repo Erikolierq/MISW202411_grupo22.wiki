@@ -41,13 +41,16 @@ Desarrollamos modelos de arquitectura utilizando microservicios para soportar la
 - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZHvfCWzjwxJoi2JTbQF-y4BIdu2D8HK0sCoxK9FU_zMQA?e=2hV0nF)
 
 Para visualizar la información adicional y modelos consulte:
-- [Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Cuaderno de Trabajo semana 7](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EVspFU4kWVFJmeNBNPPAexgB3qCknNYh5C4zC0dKX01nZQ?e=aBcHuL)
 - [Diseño de Arquitectura del Proyecto: SportApp - Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Dise%C3%B1o-de-Arquitectura-del-Proyecto:-SportApp)
-- [Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Página Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
+
 
 ## Paso 3: Aplicación de Tácticas de Arquitectura
 
 Aplicaremos tácticas enfocadas en mejorar la seguridad del sistema. Esto incluirá la implementación de modelos de certificados de seguridad y autorizadores para asegurar una operación continua y eficaz del sistema incluso en situaciones adversas de intentos de infiltración.
+
+
+- [Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Cuaderno de Trabajo semana 7](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EVspFU4kWVFJmeNBNPPAexgB3qCknNYh5C4zC0dKX01nZQ?e=aBcHuL)
+- [Tácticas de arquitectura para favorecer la confidencialidad y la integridad en Microservicios - Página Wiki](https://github.com/Erikolierq/MISW202411_grupo22/wiki/T%C3%A1cticas-de-arquitectura-para-favorecer-la-confidencialidad-y-la-integridad-en-arquitecturas-basadas-en-Microservicios)
 
 ## Paso 4: Diseño de Experimento
 
