@@ -78,18 +78,8 @@
 
 | Integrante      | Tareas a Realizar                                                                               | Esfuerzo Estimado |
 |-----------------|-------------------------------------------------------------------------------------------------|-------------------|
-| Eduardo Benito  | Liderará el desarrollo backend y la implementación de microservicios seguros.                    | 8                 |
-| Apoyo Camilo Peña |                                                                                                 |                   |
-| Apoyo 2 Juan Bermudez |                                                                                               |                   |
-| Juan Bermudez   | Se enfocará en el desarrollo frontend asegurando la implementación de las medidas de seguridad en el cliente. | 8 |
-| Apoyo Camilo Peña |                                                                                                 |                   |
-| Apoyo 2 Eduardo Benito |                                                                                               |                   |
-| Erik Olier      | Configurará y administrará la infraestructura en Azure y liderará pruebas y resultados en el análisis de seguridad. | 8 |
-| Apoyo Irina Sinning |                                                                                                |                   |
-| Apoyo 2 Juan Bermudez |                                                                                                |                   |
-| Camilo Peña     | Configurar la plataforma de mensajería, crucial para las notificaciones de seguridad.           | 8                 |
-| Apoyo Eric Olier |                                                                                                 |                   |
-| Apoyo 2 Irina Sinnig |                                                                                                 |                   |
-| Irina Sinning   | Asistirá en la configuración de la cola de mensajes y la integración de sistemas de mensajería. | 8                 |
-| Apoyo Eduardo Benito |                                                                                                 |                   |
-| Apoyo 2 Erik Olier |                                                                                                  |                   |
+| Eduardo Benito, Apoyo Camilo Peña, Apoyo 2 Juan Bermudez  | Liderará el desarrollo backend y la implementación de microservicios seguros.                    | 8 |                                                                                             |                   |
+| Juan Bermudez,  Apoyo Camilo Peña, Apoyo 2 Eduardo Benito    | Se enfocará en el desarrollo frontend asegurando la implementación de las medidas de seguridad en el cliente. | 8 |
+| Erik Olier,  Apoyo Irina Sinning , Apoyo 2 Juan Bermudez | Configurará y administrará la infraestructura en Azure y liderará pruebas y resultados en el análisis de seguridad. | 8 |
+| Camilo Peña, Apoyo Eric Olier, Apoyo 2 Irina Sinnig | Configurar la plataforma de mensajería, crucial para las notificaciones de seguridad.           | 8|
+| Irina Sinning,Apoyo Eduardo Benito, Apoyo 2 Erik Olier | Asistirá en la configuración de la cola de mensajes y la integración de sistemas de mensajería. | 8  |               
