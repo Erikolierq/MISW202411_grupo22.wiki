@@ -99,3 +99,11 @@ La planificación se organiza en un Backlog consúltelo a través del siguiente 
 | **Tácticas**          |   Monitor y Mensajería Asíncrona  |
 | **Vistas Arquitectónicas** | - **Funcional**: Independencia en despliegues, monitoreo en tiempo real. <br> - **Despliegue**: Contenedores, TCP/IP, API Gateway para gestión de tráfico y seguridad. <br> - **Información**: Control de tráfico y monitoreo vía API Gateway, diseño simplificado por microservicios. <br> - **Concurrencia**: Monitoreo constante durante entrenamientos para notificaciones de riesgo. |
 | **Objetivo**          | Garantizar la optimización la experiencia del usuario, con un diseño actualizado de las vistas orientado a detectar y enmascarar fallos. |
+
+
+| Aspecto | Descripción |
+|-----------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| **Estrategia** | Refinamiento de Arquitectura para reforzar Seguridad y Resiliencia |
+| **Tácticas** | Implementación de Servicios de Autenticación y Certificación, Uso de Mensajería Asíncrona, Aislamiento de Servicios |
+| **Vistas Arquitectónicas** | - **Funcional**: Distintos microservicios para ejercicio, usuario, y entrenamiento con responsabilidades claramente separadas. <br> - **Despliegue**: Microservicios contenerizados facilitando despliegues independientes y escalabilidad, comunicación segura mediante TCP/IP. <br> - **Información**: Uso de API Gateway como punto de control y enrutamiento, gestionando la autorización y autenticación de solicitudes. <br> - **Concurrencia**: Sistema de colas para manejar procesos asíncronos y distribución de carga, mejorando la capacidad de respuesta y la gestión de fallos. |
+| **Objetivo** | Asegurar la integridad y confidencialidad de los datos de los usuarios mediante una arquitectura segura y robusta, con la capacidad de manejar y recuperarse de incidentes de seguridad de manera eficiente, manteniendo la experiencia del usuario sin interrupciones. |
