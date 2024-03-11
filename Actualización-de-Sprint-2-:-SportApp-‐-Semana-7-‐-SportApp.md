@@ -71,7 +71,7 @@ Tras recoger los datos experimentales, analizaremos los resultados para verifica
 ## Aspectos Importantes de Desarrollo
 - Implementación en Python/Flask.
 - Presupuesto y equipo definidos para diseño y desarrollo.
-- Periodo de 8 semanas.
+- Periodo de 2 semanas.
 
 ## Enlaces del Proyecto SportApp
 
