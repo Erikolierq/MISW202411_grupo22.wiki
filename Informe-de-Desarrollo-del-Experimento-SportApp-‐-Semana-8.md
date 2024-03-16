@@ -58,7 +58,32 @@ El experimento "Validación de seguridad, integridad y confidencialidad para el 
 - Implementación de una cola de mensajes utilizando Celery y Redis para manejar la comunicación asincrónica entre los microservicios.
 - Configuración de mecanismos de reintento y manejo de errores para asegurar la entrega confiable de mensajes críticos.
 - Integración de la cola de mensajes con el sistema de alertas de seguridad para notificar a los usuarios sobre eventos relevantes de manera oportuna.
+- **Configuración del Broker:** Utilizamos Redis como nuestro broker de mensajes, configurando Celery para gestionar la comunicación entre nuestra aplicación y las tareas en segundo plano.
 
+- **Tareas Asincrónicas:** Hemos desarrollado tareas específicas, como `send_message`, `send_security_alert`, `send_training_confirmation`, `send_verification_email`, y `send_password_reset_email`, que se ejecutan de manera asincrónica para no bloquear el flujo principal de la aplicación.
+
+- **Políticas de Retries:** Configuramos Celery para manejar automáticamente los reintentos de tareas fallidas, estableciendo políticas de reintento que incluyen retrasos exponenciales entre intentos.
+
+- **Manejo de Errores y Resultados:** Implementamos mecanismos de monitoreo y registro de tareas para capturar y analizar errores, utilizando las funcionalidades de registro de Celery y los backends de resultados para almacenar los estados de las tareas.
+
+- **Escalabilidad y Distribución de Tareas:** Celery nos permite escalar horizontalmente nuestra capacidad de procesamiento de tareas, añadiendo más workers según sea necesario.
+
+
+Para configurar Celery de manera resumida en un proyecto Flask, sigue estos pasos:
+
+##### Instalar Celery y Redis:
+
+Asegúrate de tener Celery y Redis instalados en tu entorno. Puedes instalar Celery con pip:
+
+```bash
+pip install celery
+pip install redis
+```
+Asegúrate de estar dentro de la carpeta del proyecto sportapp para ejecutar comandos de Celery. 
+
+```bash
+celery -A app.tasks.celery worker --loglevel=info 
+```
 ### Pruebas de Seguridad
 
 - Realización de pruebas de penetración para identificar y corregir vulnerabilidades en los microservicios y la infraestructura de la plataforma.
@@ -77,16 +102,22 @@ El experimento "Validación de seguridad, integridad y confidencialidad para el 
 - Desafío: Problemas de rendimiento al procesar un alto volumen de mensajes en la cola de mensajería.
 - Solución: Optimización de la configuración de Celery y Redis, y escalado horizontal del número de workers para mejorar la capacidad de procesamiento.
 
+
+## Documentación
+
+* Documentación del Backend - Experimento de Seguridad SportApp-2: Ve a la página de la wiki: [Documentación del Backend ‐Experimento de Seguridad SportApp‐2](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Documentaci%C3%B3n-del-Backend-%E2%80%90Experimento-de-Seguridad-SportApp%E2%80%902).
+
+* Documentación del Frontend - Experimento de Seguridad SportApp-3: Ve a la página de la wiki: [Documentación del Frontend ‐Experimento de Seguridad SportApp‐3](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Documentaci%C3%B3n-del-Frontend-%E2%80%90Experimento-de-Seguridad-SportApp%E2%80%903).
+
+
 ## Resultados y Conclusiones
 
 - El experimento demostró que el enfoque arquitectónico adoptado es efectivo para proteger la información y garantizar la seguridad, confidencialidad e integridad de los datos en SportApp.
 - Se confirmó la hipótesis de que la implementación de microservicios especializados, una API Gateway robusta y una cola de mensajes bien configurada fortalecen la seguridad de la plataforma.
 - Se identificaron áreas de mejora, como la necesidad de fortalecer aún más las políticas de seguridad y continuar monitoreando y evaluando la eficacia de las medidas implementadas.
 
-## Próximos Pasos
-
+## Aplicaciones futuras 
 - Continuar con la optimización y el fortalecimiento de las medidas de seguridad en todos los componentes del sistema.
 - Desarrollar e implementar estrategias adicionales para la detección y respuesta a incidentes de seguridad.
 - Realizar pruebas periódicas y auditorías de seguridad para garantizar la adaptabilidad del sistema a las amenazas emergentes.
 
-Este informe resalta el compromiso del equipo de SportApp con la seguridad y la protección de los datos de los usuarios, y sienta las bases para futuras mejoras y desarrollos en la plataforma.
