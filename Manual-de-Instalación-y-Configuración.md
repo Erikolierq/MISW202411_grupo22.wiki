@@ -36,7 +36,7 @@ Para preparar su ambiente de desarrollo, siga el [tutorial de alistamiento](http
    
 ### Configurar entornos virtuales
 
-Antes de realizar este paso, es necesario clonar el backend del proyecto base disponible en el [repositorio](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Backend-Grupo08.git) y abrirlo en Visual Studio Code.
+Antes de realizar este paso, es necesario clonar el backend del proyecto base disponible en el [repositorio](https://github.com/Erikolierq/MISW202411_grupo22.git) y abrirlo en Visual Studio Code.
 
 #### Instale el entorno virtual.
 * `py -m pip install --user virtualenv`
@@ -90,7 +90,7 @@ Verifique la instalación de Node.js ejecutando en la terminal el comando `node 
 
 ### Instalar Angular CLI
 
-Antes de realizar este paso del tutorial, es necesario clonar el frontend del proyecto base disponible en el [repositorio](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202411-Frontend-Grupo08.git) y abrirlo en Visual Studio Code.
+Antes de realizar este paso del tutorial, es necesario clonar el frontend del proyecto base disponible en el [repositorio](https://github.com/Erikolierq/MISW202411_grupo22.git) y abrirlo en Visual Studio Code.
 
 Para instalar Angular CLI, realice los siguientes pasos:
 
