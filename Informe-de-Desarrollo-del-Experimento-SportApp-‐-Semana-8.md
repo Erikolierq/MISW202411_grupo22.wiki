@@ -15,7 +15,7 @@ Creación de representaciones visuales de la arquitectura, detallando microservi
    - [Vista de Concurrencia](https://uniandes-my.sharepoint.com/:i:/g/personal/i_sinning_uniandes_edu_co/EZHvfCWzjwxJoi2JTbQF-y4BIdu2D8HK0sCoxK9FU_zMQA?e=2hV0nF)
 
 - **Documentación Técnica**: Se elaboraron especificaciones detalladas para cada componente y su interacción.
-- **Selección Tecnológica**: Se escogieron los protocolos y herramientas más adecuados, como AWS API Gateway y Celery.
+- **Selección Tecnológica**: Se escogieron los protocolos y herramientas más adecuados, como Azure API Gateway y Celery, python flask entre otros.
 
 ## Resumen del Experimento
 
