@@ -25,9 +25,8 @@ El experimento "Validación de seguridad, integridad y confidencialidad para el 
 
 ### Implementación de Microservicios
 
-#### Microservicio de Autenticación
-
-- Desarrollo del sistema de autenticación utilizando tokens JWT para asegurar que solo los usuarios con credenciales válidas puedan acceder a la plataforma.
+#### Microservicio de Autenticación: 
+- Desarrollo del sistema de autenticación utilizando tokens JWT para asegurar que solo los usuarios con credenciales válidas puedan acceder a la plataforma. 
 - Implementación de la autenticación de dos factores para proporcionar una capa adicional de seguridad.
 - Pruebas unitarias y de integración para validar la funcionalidad y la seguridad del servicio de autenticación.
 
