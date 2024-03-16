@@ -11,7 +11,7 @@
 |**Título del experimento**| **Validación de seguridad, integridad y confidencialidad para el aplicativo SportAPP Frente a Amenazas y Accesos No Autorizados​ en SportApp**|
 |------------------------|---------------------------|
 | Propósito del experimento  | Evaluar la capacidad para SportAPP de mantener confidencialidad e integridad de la información dentro de la plataforma, incluso frente a intentos de acceso no autorizado y manipulación. |
-| Resultados Obtenidos | |
+| Resultados Obtenidos |El experimento demostró que el enfoque arquitectónico adoptado es efectivo para proteger la información y garantizar la seguridad, confidencialidad e integridad de los datos en SportApp.​ Se confirmó la hipótesis de que la implementación de microservicios especializados, una API Gateway robusta y una cola de mensajes bien configurada fortalecen la seguridad de la plataforma.​ Se identificaron áreas de mejora, como la necesidad de fortalecer aún más las políticas de seguridad y continuar monitoreando y evaluando la eficacia de las medidas implementadas. |
 | Esfuerzo total invertido | 40 horas hombre distribuidas a lo largo de una semana.|
 
 
