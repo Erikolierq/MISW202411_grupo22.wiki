@@ -5,8 +5,6 @@ Este informe proporciona un análisis detallado del progreso y los resultados de
 
 ### Definición de la Arquitectura del Sistema
 
-Se realizaron sesiones de trabajo enfocadas en:
-
 #### Diseño Conceptual
 Creación de representaciones visuales de la arquitectura, detallando microservicios y conectores:
 
