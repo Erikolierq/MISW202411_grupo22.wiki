@@ -28,6 +28,5 @@
 
 ## Evidencias
 
-  - [**Código implementado Backend - Enlace aquí** ]()
-     - [**Video- Enlace aquí** ]()
-  - [**Código implementado frontend- Enlace aquí** ]()
+  - [**Código implementado Backend - Enlace aquí** ](https://github.com/Erikolierq/MISW202411_grupo22/tree/main/SportApp-2)
+  - [**Evidencias - Enlace aquí** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Evidencias-Experimentaci%C3%B3n-%E2%80%90-Semana-8)
