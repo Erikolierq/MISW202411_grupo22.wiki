@@ -128,8 +128,7 @@
 * #### Actividades realizadas
 - [**Experimentación** ]()
   - [**Experimentación y Análisis de los resultados obtenidos - Cuaderno de Trabajo semana 8** ](https://uniandes-my.sharepoint.com/:p:/g/personal/i_sinning_uniandes_edu_co/EZuaAH8Xw1tDgV_w8o259EEBPuZ_nV19fi6ZpQUHWB3cug?e=7SIRDR)
-  - [**Experimentación y Análisis de los resultados obtenidos - Pagina Wiki** ]()
+  - [**Experimentación y Análisis de los resultados obtenidos - Pagina Wiki** ](https://github.com/Erikolierq/MISW202411_grupo22/wiki/Experimentaci%C3%B3n%E2%80%90Seguridad%E2%80%90-Semana-8)
   - [**Evidencias - Pagina Wiki** ]()
-    - [**Código implementado - Enlace aquí** ]()
 
 - [**Backlog de Arquitectura - Enlace a Project**](https://github.com/users/Erikolierq/projects/2)
