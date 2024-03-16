@@ -59,7 +59,7 @@ Ejecute el siguiente comando en la terminal para instalarlas.
 
 ### Ejecutar la aplicación
 
-Antes de ejecutar la aplicación, asegúrate de activar el ambiente virtual en el directorio de la carpeta SportApp-2. Para activarlo, utiliza el comando .\\venv\\Scripts\\activate en este directorio. Una vez activado, ejecuta el siguiente comando para correr el backend de la aplicación.
+Antes de ejecutar la aplicación, asegúrate de activar el ambiente virtual en el directorio de la carpeta o directorio **SportApp-2** con los comandos previamente explicados. Para activarlo, utiliza el comando .\\venv\\Scripts\\activate en este directorio. Una vez activado, ejecuta el siguiente comando para correr el backend de la aplicación.
 
 * `flask run`
 
@@ -103,6 +103,6 @@ Ejecute el siguiente comando para instalar Angular CLI.
 
 Ejecutar la aplicación
 
-Asegúrate de estar en el directorio de sportapp-frontend antes de ejecutar el frontend de la aplicación. Una vez en el directorio correcto, ejecuta el siguiente comando para iniciar el frontend:
+Navega al directorio **SportApp-3** y luego navega a **sportapp-frontend**. Asegúrate de estar en el directorio de **sportapp-frontend** antes de ejecutar el frontend de la aplicación. Una vez en el directorio correcto, ejecuta el siguiente comando para iniciar el frontend:
 
 * `ng serve`
