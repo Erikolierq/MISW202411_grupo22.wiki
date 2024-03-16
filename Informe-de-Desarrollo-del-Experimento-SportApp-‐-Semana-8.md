@@ -81,7 +81,12 @@ Asegúrate de estar dentro de la carpeta del proyecto sportapp para ejecutar com
 ```bash
 celery -A app.tasks.celery worker --loglevel=info 
 ```
-### Pruebas de Seguridad
+
+#### **Plataforma de Mensajería (Mailjet):** 
+* Configuración de Mailjet para el envío de correos electrónicos relacionados con alertas de seguridad, notificaciones de confirmación y comunicaciones críticas. Se establecieron políticas de seguridad para proteger la confidencialidad de los mensajes y garantizar su entrega oportuna.
+
+
+## Pruebas de Seguridad
 
 - Realización de pruebas de penetración para identificar y corregir vulnerabilidades en los microservicios y la infraestructura de la plataforma.
 - Simulación de ataques de fuerza bruta y SQL injection para evaluar la robustez de los mecanismos de autenticación y validación de entradas.
