@@ -114,9 +114,9 @@ celery -A app.tasks.celery worker --loglevel=info
 
 ## Resultados y Conclusiones
 
-- El experimento demostró que el enfoque arquitectónico adoptado es efectivo para proteger la información y garantizar la seguridad, confidencialidad e integridad de los datos en SportApp.
+- El experimento demostró que el enfoque arquitectónico adoptado es efectivo para proteger la información y garantizar la seguridad, confidencialidad e integridad de los datos en SportApp. utilizando estrategias de arquitectura que favorecen la seguridad, adoptando mecanismos que al final garantizan que se mitiga el riesgo de ataque.
 - Se confirmó la hipótesis de que la implementación de microservicios especializados, una API Gateway robusta y una cola de mensajes bien configurada fortalecen la seguridad de la plataforma.
-- Se identificaron áreas de mejora, como la necesidad de fortalecer aún más las políticas de seguridad y continuar monitoreando y evaluando la eficacia de las medidas implementadas.
+- Se identificaron áreas de mejora, como la necesidad de fortalecer aún más las políticas de seguridad y continuar monitoreando y evaluando la eficacia de las medidas implementadas, adicional se debe implementar una estrategia de seguridad que involucre a los diferentes usuarios para que sus datos o información debe ser de manera personal e intransferible.
 
 ## Aplicaciones futuras 
 - Continuar con la optimización y el fortalecimiento de las medidas de seguridad en todos los componentes del sistema.
